@@ -1,0 +1,142 @@
+.submission-section {
+  background-color: var(--color-bg-light);
+  padding-block: 84px;
+}
+
+.submission-card {
+  max-width: 760px;
+  margin-inline: auto;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-burgundy-border);
+  border-radius: var(--radius-sm);
+  padding: 46px 44px;
+  box-shadow: var(--shadow-md);
+}
+
+.submission-heading {
+  font-family: var(--font-serif);
+  font-size: clamp(1.6rem, 2.5vw, 2rem);
+  font-weight: 700;
+  color: var(--color-burgundy);
+  margin-bottom: 12px;
+}
+
+.submission-intro {
+  font-size: 0.96rem;
+  color: var(--color-text-muted);
+  margin-bottom: 30px;
+  line-height: 1.7;
+}
+
+.submission-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.submission-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding-block: 18px;
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.submission-step:last-child {
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.submission-step-badge {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-burgundy);
+  color: var(--color-white);
+  font-weight: 700;
+  font-size: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+}
+
+.submission-step-title {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 4px;
+}
+
+.submission-step-desc {
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+  margin-bottom: 0;
+}
+
+.submission-cta-wrap {
+  margin-top: 32px;
+  display: flex;
+  justify-content: center;
+}
+
+.whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 28px;
+  border: 1.5px solid var(--color-whatsapp);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-white);
+  color: var(--color-whatsapp);
+  transition: background-color var(--transition-fast), color var(--transition-fast),
+    transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.whatsapp-btn:hover {
+  background-color: var(--color-whatsapp);
+  color: var(--color-white);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(35, 134, 82, 0.25);
+}
+
+.whatsapp-btn-text {
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+  line-height: 1.2;
+}
+
+.whatsapp-btn-title {
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+[dir='rtl'] .whatsapp-btn-title {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.96rem;
+}
+
+.whatsapp-btn-sub {
+  font-size: 0.72rem;
+  font-weight: 500;
+  opacity: 0.85;
+  margin-top: 2px;
+}
+
+@media (max-width: 640px) {
+  .submission-section {
+    padding-block: 64px;
+  }
+
+  .submission-card {
+    padding: 30px 20px;
+  }
+
+  .submission-step {
+    gap: 14px;
+  }
+}
