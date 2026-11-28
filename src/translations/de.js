@@ -1,210 +1,172 @@
 const de = {
   meta: {
-    pageTitle: 'Nida Übersetzungsbüro | Beeidigte & Notarielle Übersetzungen',
+    pageTitle: 'NOVATER | Notariell Beglaubigte Übersetzungsdienste',
   },
   brand: {
-    name: 'NIDA',
+    name: 'NOVATER',
     tagline: 'NOTARIELL BEGLAUBIGTE ÜBERSETZUNGSDIENSTE',
-    eyebrow: 'NIDA ÜBERSETZUNGSDIENSTE',
+    eyebrow: 'NOVATER ÜBERSETZUNGSDIENSTE',
   },
   topBar: {
-    workingHoursLabel: 'Mo – Fr',
-    workingHoursValue: '09:00 - 17:00',
-    location: 'Istanbul / Türkei',
-    phone: '+90 (5XX) XXX XX XX',
+    location: 'Sultanbeyli / Istanbul',
+    workingHours: 'Mo – Fr 09:00 – 18:00',
     quoteCta: 'Angebot anfordern',
-    languageAriaLabel: 'Sprache auswählen',
   },
   nav: {
     home: 'Startseite',
     services: 'Leistungen',
-    corporate: 'Über uns',
+    about: 'Über uns',
     faq: 'Häufige Fragen',
     contact: 'Kontakt',
     quoteCta: 'Angebot anfordern',
-    menuOpenLabel: 'Navigationsmenü öffnen',
-    menuCloseLabel: 'Navigationsmenü schließen',
+    menuLabel: 'Menü öffnen',
+    closeLabel: 'Schließen',
   },
   hero: {
-    headingPrefix: 'Eine zuverlässige Brücke',
-    headingItalic: 'zwischen',
-    headingSuffix: 'den Sprachen.',
-    description:
-      'Mit unseren notariell beglaubigten Übersetzungsdiensten sorgen wir für Sicherheit bei Ihren Dokumenten und Klarheit in Ihrer Kommunikation.',
+    headingLine1: 'Eine verlässliche',
+    headingItalic: 'Brücke',
+    headingRegularEnd: 'zwischen Sprachen.',
+    subtitleLine1: 'Mit unseren notariell beglaubigten Übersetzungsdiensten',
+    subtitleLine2:
+      'sichern wir Vertrauen für Ihre Dokumente und Kontinuität in Ihrer Kommunikation.',
     primaryCta: 'Leistungen entdecken',
     secondaryCta: 'Kontakt per WhatsApp',
-    ribbonQuote: 'In jeder Sprache,\nan Ihrer Seite',
+    diagonalQuote: 'In jeder Sprache,\nan Ihrer Seite bei jedem Schritt',
   },
   services: {
     heading: 'Unsere Leistungen',
-    subtitle: 'Umfassende beeidigte und notariell beglaubigte Übersetzungslösungen',
     items: [
       {
         id: 'notarized',
-        title: 'Notariell Beglaubigte Übersetzung',
+        title: 'Notariell Beglaubigte\nÜbersetzung',
+        plainTitle: 'Notariell Beglaubigte Übersetzung',
         description:
-          'Fachgerechte Übersetzung und komplette Abwicklung der notariellen Beglaubigung.',
+          'Diplome, Vollmachten, Verträge und Ausweisdokumente für Behörden werden von unseren beeidigten Übersetzern übersetzt und notariell beglaubigt.',
       },
       {
         id: 'sworn',
-        title: 'Beeidigte Übersetzung',
+        title: 'Beeidigte\nÜbersetzung',
+        plainTitle: 'Beeidigte Übersetzung',
         description:
-          'Rechtsgültige Übersetzungen mit Stempel und Unterschrift unserer beeidigten Übersetzer.',
+          'International anerkannte Übersetzungen mit Stempel und Unterschrift unserer beeidigten Übersetzer für Konsulate und Behörden.',
       },
       {
         id: 'academic',
-        title: 'Akademische Übersetzung',
+        title: 'Akademische\nÜbersetzung',
+        plainTitle: 'Akademische Übersetzung',
         description:
-          'Zeugnisse, Transkripte, Fachartikel und Anerkennungsunterlagen präzise übersetzt.',
+          'Zeugnisse, Transkripte, Abschlussarbeiten, Fachartikel und Anerkennungsdokumente in präziser Fachterminologie.',
       },
       {
         id: 'legalCommercial',
-        title: 'Rechts- & Wirtschaftsübersetzung',
+        title: 'Rechts- und Wirtschafts-\nübersetzung',
+        plainTitle: 'Rechts- und Wirtschaftsübersetzung',
         description:
-          'Verträge, Vollmachten, Handelsregister und Firmenunterlagen durch Rechtsexperten.',
+          'Gesellschaftsverträge, Handelsregisterauszüge, Gerichtsurteile und Vollmachten durch juristische Fachübersetzer.',
       },
       {
         id: 'official',
-        title: 'Amtliche Dokumentübersetzung',
+        title: 'Amtliche Dokument-\nübersetzung',
+        plainTitle: 'Amtliche Dokumentübersetzung',
         description:
-          'Schnelle und fehlerfreie Übersetzung für Pässe, Ausweise, Personenstands- und Visaunterlagen.',
+          'Schnelle und fehlerfreie Übersetzung für Reisepässe, Personenstandsregister, Aufenthaltstitel und Visumsunterlagen.',
       },
       {
-        id: 'worldLanguages',
-        title: 'Übersetzung in Weltsprachen',
+        id: 'otherLanguages',
+        title: 'Weitere Sprach-\nkombinationen',
+        plainTitle: 'Weitere Sprachkombinationen',
         description:
-          'Professionelle Dienste in Türkisch, Deutsch, Englisch, Arabisch, Französisch, Russisch, Urdu und Spanisch.',
+          'Professionelle Übersetzungen zwischen Türkisch, Deutsch, Englisch, Arabisch, Persisch, Französisch, Russisch, Spanisch und Weltsprachen.',
       },
     ],
   },
-  whyChooseUs: {
-    aboutEyebrow: 'ÜBER UNS',
-    aboutHeading: 'Professionell, zuverlässig und lösungsorientiert.',
-    aboutDescription:
-      'Bei Nida stehen Qualität, Genauigkeit und Kundenzufriedenheit bei notariell beglaubigten Übersetzungen an erster Stelle. Wir unterstützen Sie in allen Sprachen für offizielle und persönliche Dokumente.',
-    aboutCta: 'Mehr erfahren',
-    whyHeading: 'Warum NIDA?',
-    pillars: [
-      { id: 'trusted', label: 'Zuverlässiger Service' },
-      { id: 'fast', label: 'Schnelle Lieferung' },
-      { id: 'support', label: 'Professionelle Beratung' },
-      { id: 'standards', label: 'Internationale Standards' },
+  about: {
+    eyebrow: 'ÜBER UNS',
+    heading: 'Professionell, zuverlässig und lösungsorientiert.',
+    body: 'Bei NOVATER stehen Qualität, Genauigkeit und Kundenzufriedenheit bei notariell beglaubigten Übersetzungen an erster Stelle. Wir unterstützen Sie in allen Sprachen für offizielle und persönliche Dokumente.',
+    cta: 'Mehr erfahren',
+  },
+  whyNovater: {
+    heading: 'Warum NOVATER?',
+    features: [
+      { id: 'trusted', label: 'Zuverlässiger\nService' },
+      { id: 'fast', label: 'Schnelle\nLieferung' },
+      { id: 'support', label: 'Professionelle\nBetreuung' },
+      { id: 'standards', label: 'Internationale\nStandards' },
     ],
   },
   ctaBanner: {
     heading: 'Kontaktieren Sie uns für Ihren Übersetzungsbedarf.',
     subtitle:
-      'Senden Sie Ihr Dokument für ein schnelles Angebot oder wenden Sie sich direkt an unser Büro.',
+      'Senden Sie Ihr Dokument für ein schnelles Angebot oder wenden Sie sich direkt an uns.',
     button: 'Zur Kontaktseite',
   },
-  faq: {
-    heading: 'Häufig gestellte Fragen',
-    items: [
+  footer: {
+    phone: '+92 3449993526',
+    phoneHref: 'tel:+923449993526',
+    email: 'info@novater.com.tr',
+    location: 'Sultanbeyli / Istanbul',
+    motto: 'Novater. In jeder Sprache an Ihrer Seite. ♡',
+    whatsappHref:
+      'https://wa.me/923449993526?text=Guten%20Tag%2C%20ich%20m%C3%B6chte%20ein%20Angebot%20von%20NOVATER%20anfordern.',
+  },
+  modal: {
+    quoteTitle: 'Schnellangebot & Dokumenteinreichung',
+    quoteSubtitle:
+      'Senden Sie Ihre Dokumente bequem per WhatsApp oder E-Mail, um sofort Preis und Bearbeitungszeit zu erhalten.',
+    steps: [
+      {
+        num: '1',
+        title: 'Klares Foto oder Scan erstellen',
+        desc: 'Erstellen Sie eine gut lesbare Aufnahme oder einen Scan Ihres Dokuments.',
+      },
+      {
+        num: '2',
+        title: 'Per WhatsApp oder E-Mail senden',
+        desc: 'Senden Sie die Datei an +92 3449993526 oder info@novater.com.tr.',
+      },
+      {
+        num: '3',
+        title: 'Angebot & Bearbeitungsstart',
+        desc: 'Unser Team prüft das Dokument, nennt Kosten und Lieferzeit und startet die notarielle Übersetzung.',
+      },
+    ],
+    sendWhatsAppCta: 'Dokument per WhatsApp senden',
+    getQuoteWhatsAppCta: 'Angebot per WhatsApp anfordern',
+    faqTitle: 'Häufig gestellte Fragen',
+    faqs: [
       {
         q: 'Kann ich Dokumente ohne Bürobesuch einreichen?',
-        a: 'Ja. Senden Sie einfach ein klares Foto oder einen Scan per WhatsApp, um sofort Preis und Bearbeitungszeit zu erhalten.',
+        a: 'Ja. Senden Sie ein klares Foto oder einen Scan per WhatsApp, um sofort Preis und Lieferzeit zu erfahren.',
       },
       {
         q: 'Wie lange dauert eine notariell beglaubigte Übersetzung?',
-        a: 'Standarddokumente mit einer Seite werden in der Regel noch am selben Werktag übersetzt und notariell beglaubigt.',
+        a: 'Standarddokumente mit einer Seite werden meist am selben Werktag übersetzt und notariell beglaubigt.',
       },
       {
-        q: 'Welche Sprachen werden abgedeckt?',
-        a: 'Wir übersetzen beeidigt und beglaubigt in Türkisch, Deutsch, Englisch, Arabisch, Französisch, Russisch, Urdu, Spanisch und viele weitere Sprachen.',
+        q: 'Welche Sprachen werden unterstützt?',
+        a: 'Wir übersetzen beeidigt und beglaubigt in Deutsch, Türkisch, Englisch, Arabisch, Persisch, Französisch, Russisch, Spanisch und vielen weiteren Sprachen.',
       },
     ],
-  },
-  documentSubmission: {
-    heading: 'Ablauf der Dokumenteinreichung',
-    intro:
-      'Sie können den Übersetzungsprozess Ihrer Unterlagen schnell starten, ohne persönlich in unser Büro zu kommen. Folgen Sie einfach den nachstehenden Schritten.',
-    steps: [
-      {
-        number: '1',
-        title: 'Dokument fotografieren oder scannen',
-        description:
-          'Erstellen Sie einen Scan oder ein gut lesbares Foto Ihres Dokuments.',
-      },
-      {
-        number: '2',
-        title: 'Dokument einsenden',
-        description:
-          'Senden Sie Ihr Dokument bequem über WhatsApp oder unseren verfügbaren Kommunikationskanal.',
-      },
-      {
-        number: '3',
-        title: 'Bearbeitung starten',
-        description:
-          'Unser Team prüft das Dokument und informiert Sie umgehend über die Übersetzungskosten und die voraussichtliche Bearbeitungszeit.',
-      },
-    ],
-    whatsappCta: 'Dokument senden',
-    whatsappSublabel: 'Unser WhatsApp-Kontakt',
-    whatsappMessage:
-      'Guten Tag, ich möchte ein Dokument beim Übersetzungsbüro Nida einreichen und ein Angebot erhalten.',
-  },
-  testimonials: {
-    heading: 'Kundenbewertungen',
-    subtitle: 'Erfahrungen unserer Kunden, die sich für uns entschieden haben',
-    prevLabel: 'Vorherige Bewertungen',
-    nextLabel: 'Nächste Bewertungen',
-    dotLabel: 'Bewertungsseite',
-    items: [
-      {
-        id: 1,
-        quote:
-          'Die notariell beglaubigte Übersetzung unserer Unternehmensgründungsunterlagen wurde pünktlich geliefert. Ein äußerst kompetentes Team.',
-        author: 'Zeynep K.',
-        service: 'Notariell beglaubigte Übersetzung',
-      },
-      {
-        id: 2,
-        quote:
-          'Die Unterstützung über WhatsApp für meine Zeugnisanerkennung war reibungslos. Schneller, fehlerfreier und verlässlicher Service.',
-        author: 'Mustafa A.',
-        service: 'Beeidigte Übersetzung',
-      },
-      {
-        id: 3,
-        quote:
-          'Seit Jahren vertrauen wir unsere Unternehmensverträge und Handelsunterlagen diesem Büro an – stets pünktlich und präzise.',
-        author: 'John D.',
-        service: 'Rechts- & Wirtschaftsübersetzung',
-      },
-      {
-        id: 4,
-        quote:
-          'Dank der kompetenten Begleitung beim Notar und Grundbuchamt verlief unser gesamter Termin ohne jede Verzögerung.',
-        author: 'Elif Y.',
-        service: 'Amtliche Dokumentübersetzung',
-      },
-      {
-        id: 5,
-        quote:
-          'Meine amtlichen Dokumente wurden schneller als erwartet übersetzt und beglaubigt, mit herausragender juristischer Genauigkeit.',
-        author: 'Ahmed H.',
-        service: 'Beeidigte Übersetzung',
-      },
-      {
-        id: 6,
-        quote:
-          'Strikte Vertraulichkeit und Präzision bei juristischen Formulierungen machen das Übersetzungsbüro Nida zu unserer ersten Wahl.',
-        author: 'Elena S.',
-        service: 'Rechtsübersetzung',
-      },
+    aboutDetailsTitle: 'Unser Unternehmensansatz bei NOVATER',
+    aboutHighlights: [
+      'Erfahrene beeidigte Übersetzer mit juristischer Fachkompetenz',
+      'Strenge Vertraulichkeit und Datenschutz für alle Unterlagen',
+      'Komplette Unterstützung bei Notar, Apostille und Konsulaten',
+      'Schnelle und termingerechte Lieferung aus Sultanbeyli / Istanbul',
     ],
   },
-  footer: {
-    companyHeading: 'NIDA',
-    companyDescription: 'Notariell beglaubigte & beeidigte Übersetzungsdienste',
-    phoneValue: '+90 (5XX) XXX XX XX',
-    emailValue: 'info@nida-translation.example',
-    city: 'Istanbul / Türkei',
-    addressPlaceholder:
-      '[Platzhalter Büroadresse: Musterviertel, Musterstraße Nr. XX, Istanbul, Türkei]',
-    signature: 'Nida. In jeder Sprache für Sie da',
-    mapTitle: 'Standortkarte Istanbul, Türkei',
-    copyright: '© 2026 Nida Übersetzungsbüro. Alle Rechte vorbehalten.',
+  languageSwitcher: {
+    buttonAria: 'Sprache auswählen',
+    title: 'Sprache auswählen',
+    searchPlaceholder: 'Sprachen suchen...',
+    recentLabel: 'Zuletzt gewählt',
+    allLabel: 'Alle Weltsprachen',
+    noResults: 'Keine passende Sprache gefunden.',
+    verifiedBadge: 'Vollständig',
+    fallbackBadge: 'Ausweichsprache',
+    fallbackNotice:
+      'Verifizierte Ausweichsprache aktiv; bereit für Übersetzungs-API-Integration.',
   },
 };
 

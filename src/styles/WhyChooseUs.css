@@ -140,7 +140,7 @@
 .why-card-arc {
   position: absolute;
   top: -36px;
-  right: -36px;
+  inset-inline-end: -36px;
   width: 96px;
   height: 96px;
   border-radius: 50%;
@@ -151,7 +151,7 @@
 .why-card-sparkle {
   position: absolute;
   top: 10px;
-  right: 12px;
+  inset-inline-end: 12px;
   color: rgba(67, 43, 71, 0.4);
   pointer-events: none;
 }
@@ -177,11 +177,11 @@
   text-align: center;
   gap: 7px;
   padding-inline: 6px;
-  border-right: 1px solid var(--color-divider);
+  border-inline-end: 1px solid var(--color-divider);
 }
 
 .why-pillar-item:last-child {
-  border-right: none;
+  border-inline-end: none;
 }
 
 .why-pillar-icon {
@@ -217,7 +217,7 @@
 
 .cta-banner-left-art {
   position: absolute;
-  left: 10px;
+  inset-inline-start: 10px;
   bottom: 0;
   width: 210px;
   height: 70px;
@@ -227,7 +227,7 @@
 
 .cta-banner-right-art {
   position: absolute;
-  right: 8px;
+  inset-inline-end: 8px;
   bottom: 0;
   width: 185px;
   height: 72px;
@@ -241,7 +241,7 @@
   display: flex;
   align-items: center;
   gap: 14px;
-  padding-left: clamp(0px, 11vw, 155px);
+  padding-inline-start: clamp(0px, 11vw, 155px);
 }
 
 .cta-banner-mail-icon {
@@ -283,7 +283,7 @@
   font-size: 0.82rem;
   font-weight: 600;
   white-space: nowrap;
-  margin-right: clamp(0px, 9vw, 130px);
+  margin-inline-end: clamp(0px, 9vw, 130px);
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.16);
   transition: background-color var(--transition-fast), transform var(--transition-fast);
 }
@@ -295,11 +295,11 @@
 
 @media (max-width: 1120px) {
   .cta-banner-content {
-    padding-left: 0;
+    padding-inline-start: 0;
   }
 
   .cta-banner-btn {
-    margin-right: 0;
+    margin-inline-end: 0;
   }
 
   .cta-banner-left-art,

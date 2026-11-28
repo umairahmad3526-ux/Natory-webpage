@@ -1,94 +1,98 @@
 const tr = {
   meta: {
-    pageTitle: 'Nida Tercüme Hizmetleri | Noter Onaylı ve Yeminli Çeviri',
+    pageTitle: 'NOVATER | Noter Onaylı Tercüme Hizmetleri',
   },
   brand: {
-    name: 'NİDA',
+    name: 'NOVATER',
     tagline: 'NOTER ONAYLI TERCÜME HİZMETLERİ',
-    eyebrow: 'NİDA TERCÜME HİZMETLERİ',
+    eyebrow: 'NOVATER TERCÜME HİZMETLERİ',
   },
   topBar: {
-    workingHoursLabel: 'Hafta İçi',
-    workingHoursValue: '09.00 - 17.00',
-    location: 'İstanbul / Türkiye',
-    phone: '+90 (5XX) XXX XX XX',
+    location: 'Sultanbeyli / İstanbul',
+    workingHours: 'Hafta İçi 09.00 – 18.00',
     quoteCta: 'Teklif Al',
-    languageAriaLabel: 'Dil seçimi',
   },
   nav: {
     home: 'Ana Sayfa',
     services: 'Hizmetlerimiz',
-    corporate: 'Hakkımızda',
+    about: 'Hakkımızda',
     faq: 'Sıkça Sorulan Sorular',
     contact: 'İletişim',
     quoteCta: 'Teklif Al',
-    menuOpenLabel: 'Menüyü aç',
-    menuCloseLabel: 'Menüyü kapat',
+    menuLabel: 'Menüyü aç',
+    closeLabel: 'Kapat',
   },
   hero: {
-    headingPrefix: 'Diller arasında',
+    headingLine1: 'Diller arasında',
     headingItalic: 'güvenilir',
-    headingSuffix: 'bir köprü.',
-    description:
-      'Noter onaylı tercüme hizmetlerimizle, belgelerinizde güven, iletişiminizde kesintisizlik sağlıyoruz.',
+    headingRegularEnd: 'bir köprü.',
+    subtitleLine1: 'Noter onaylı tercüme hizmetlerimizle,',
+    subtitleLine2:
+      'belgelerinizde güven, iletişiminizde kesintisizlik sağlıyoruz.',
     primaryCta: 'Hizmetlerimizi Keşfedin',
     secondaryCta: 'WhatsApp ile İletişim',
-    ribbonQuote: 'Her dilde,\nher adımda yanınızdayız',
+    diagonalQuote: 'Her dilde,\nher adımda yanınızdayız',
   },
   services: {
     heading: 'Hizmetlerimiz',
-    subtitle: 'Tüm dillerde kapsamlı, yeminli ve noter onaylı çeviri çözümleri',
     items: [
       {
         id: 'notarized',
-        title: 'Noter Onaylı Tercüme',
+        title: 'Noter Onaylı\nTercüme',
+        plainTitle: 'Noter Onaylı Tercüme',
         description:
-          'Resmi kurumlara sunulacak belgelerinizin çevirisi ve noter tasdik işlemleri eksiksiz takip edilir.',
+          'Resmi kurumlara sunulacak diploma, vekaletname, sözleşme ve kimlik belgeleriniz yeminli tercümanlarımızca çevrilir ve noter tasdik süreçleri eksiksiz takip edilir.',
       },
       {
         id: 'sworn',
-        title: 'Yeminli Tercüme',
+        title: 'Yeminli\nTercüme',
+        plainTitle: 'Yeminli Tercüme',
         description:
-          'Yeminli tercümanlarımız tarafından imzalı ve kaşeli, uluslararası geçerliliğe sahip çeviriler.',
+          'Konsolosluklar, resmi makamlar ve kurumsal başvurular için yeminli tercüman imzalı ve kaşeli, uluslararası geçerliliğe sahip çeviri hizmeti.',
       },
       {
         id: 'academic',
-        title: 'Akademik Tercüme',
+        title: 'Akademik\nTercüme',
+        plainTitle: 'Akademik Tercüme',
         description:
-          'Diploma, transkript, makale ve denklik evraklarınız akademik terminolojiye uygun çevrilir.',
+          'Lisans ve yüksek lisans diplomaları, transkriptler, tezler, akademik makaleler ve denklik belgeleri akademik terminolojiye uygun biçimde tercüme edilir.',
       },
       {
         id: 'legalCommercial',
-        title: 'Hukuki ve Ticari Tercüme',
+        title: 'Hukuki ve Ticari\nTercüme',
+        plainTitle: 'Hukuki ve Ticari Tercüme',
         description:
-          'Sözleşmeler, vekaletnameler, ticaret sicil ve şirket evraklarında uzman hukuk çevirisi.',
+          'Şirket sözleşmeleri, ticaret sicil gazeteleri, mahkeme kararları ve vekaletnameler hukuk terminolojisine hakim uzman ekibimizle çevrilir.',
       },
       {
         id: 'official',
-        title: 'Resmi Belge Tercümesi',
+        title: 'Resmi Belge\nTercümesi',
+        plainTitle: 'Resmi Belge Tercümesi',
         description:
-          'Pasaport, kimlik, nüfus kayıt örneği ve vize belgeleriniz için hızlı ve hatasız tercüme.',
+          'Pasaport, nüfus kayıt örneği, ikamet izni, doğum belgesi ve vize evraklarınız için hızlı ve hatasız tercüme çözümleri.',
       },
       {
-        id: 'worldLanguages',
-        title: 'Dünya Dillerinde Tercüme',
+        id: 'otherLanguages',
+        title: 'Diğer Dil Çiftlerinde\nTercüme',
+        plainTitle: 'Diğer Dil Çiftlerinde Tercüme',
         description:
-          'İngilizce, Arapça, Almanca, Fransızca, Rusça, Urduca, İspanyolca ve onlarca dilde profesyonel hizmet.',
+          'İngilizce, Almanca, Arapça, Farsça, Fransızca, Rusça, Urduca, İspanyolca ve tüm dünya dilleri arasında çift yönlü profesyonel tercüme desteği.',
       },
     ],
   },
-  whyChooseUs: {
-    aboutEyebrow: 'HAKKIMIZDA',
-    aboutHeading: 'Profesyonel, güvenilir ve çözüm odaklı.',
-    aboutDescription:
-      'Nida olarak, noter onaylı tercüme hizmetlerinde kaliteyi, doğruluğu ve müşteri memnuniyetini ön planda tutuyoruz. Tüm dillerde, resmi ve kişisel belgeleriniz için yanınızdayız.',
-    aboutCta: 'Daha Fazla Bilgi',
-    whyHeading: 'Neden NİDA?',
-    pillars: [
-      { id: 'trusted', label: 'Güvenilir Hizmet' },
-      { id: 'fast', label: 'Hızlı Teslimat' },
-      { id: 'support', label: 'Profesyonel Destek' },
-      { id: 'standards', label: 'Uluslararası Standartlar' },
+  about: {
+    eyebrow: 'HAKKIMIZDA',
+    heading: 'Profesyonel, güvenilir ve çözüm odaklı.',
+    body: 'NOVATER olarak, noter onaylı tercüme hizmetlerinde kaliteyi, doğruluğu ve müşteri memnuniyetini ön planda tutuyoruz. Tüm dillerde, resmi ve kişisel belgeleriniz için yanınızdayız.',
+    cta: 'Daha Fazla Bilgi',
+  },
+  whyNovater: {
+    heading: 'Neden NOVATER?',
+    features: [
+      { id: 'trusted', label: 'Güvenilir\nHizmet' },
+      { id: 'fast', label: 'Hızlı\nTeslimat' },
+      { id: 'support', label: 'Profesyonel\nDestek' },
+      { id: 'standards', label: 'Uluslararası\nStandartlar' },
     ],
   },
   ctaBanner: {
@@ -97,114 +101,72 @@ const tr = {
       'Hızlı teklif almak için formu doldurun veya bizimle iletişime geçin.',
     button: 'İletişim Sayfasına Git',
   },
-  faq: {
-    heading: 'Sıkça Sorulan Sorular',
-    items: [
-      {
-        q: 'Ofise gelmeden belge gönderebilir miyim?',
-        a: 'Evet. Belgenizin net bir fotoğrafını veya taramasını WhatsApp üzerinden göndererek anında fiyat ve teslim süresi bilgisi alabilirsiniz.',
-      },
-      {
-        q: 'Noter onaylı tercüme süreci ne kadar sürer?',
-        a: 'Standart tek sayfalık belgeler genellikle aynı gün içinde yeminli tercüman tarafından çevrilir ve noter tasdiki tamamlanır.',
-      },
-      {
-        q: 'Hangi dillerde yeminli tercüme hizmeti veriyorsunuz?',
-        a: 'Türkçe, İngilizce, Arapça, Almanca, Fransızca, Rusça, Urduca, İspanyolca başta olmak üzere tüm dünya dillerinde yeminli ve noter onaylı tercüme sunuyoruz.',
-      },
-    ],
+  footer: {
+    phone: '+92 3449993526',
+    phoneHref: 'tel:+923449993526',
+    email: 'info@novater.com.tr',
+    location: 'Sultanbeyli / İstanbul',
+    motto: 'Novater. Her dilde yanınızda. ♡',
+    whatsappHref:
+      'https://wa.me/923449993526?text=Merhaba%2C%20NOVATER%20Terc%C3%BCme%20Hizmetleri%20hakk%C4%B1nda%20teklif%20almak%20istiyorum.',
   },
-  documentSubmission: {
-    heading: 'Belge Gönderim Süreci',
-    intro:
-      'Belgelerinizin tercüme sürecini büromuza gelmeden hızlıca başlatabilirsiniz. Belge göndermek için aşağıdaki adımları takip etmeniz yeterlidir.',
+  modal: {
+    quoteTitle: 'Hızlı Teklif & Belge Gönderimi',
+    quoteSubtitle:
+      'Belgelerinizi büromuza gelmeden WhatsApp veya iletişim kanallarımız üzerinden ileterek anında fiyat ve teslim süresi bilgisi alabilirsiniz.',
     steps: [
       {
-        number: '1',
-        title: 'Belgenizin Görüntüsünü Alın',
-        description:
-          'Taranmış bir kopyasını veya yazıları net okunan bir fotoğrafını hazırlayın.',
+        num: '1',
+        title: 'Belgenizin Görüntüsünü Hazırlayın',
+        desc: 'Taranmış kopyasını veya yazıları net okunan bir fotoğrafını çekin.',
       },
       {
-        number: '2',
-        title: 'Belgenizi Gönderin',
-        description:
-          'Belgenizi WhatsApp hattımız veya mevcut iletişim kanallarımız üzerinden doğrudan bize iletin.',
+        num: '2',
+        title: 'WhatsApp veya E-posta ile Gönderin',
+        desc: 'Belgenizi +92 3449993526 WhatsApp hattımıza veya info@novater.com.tr adresimize iletin.',
       },
       {
-        number: '3',
-        title: 'Süreci Başlatalım',
-        description:
-          'Ekibimiz belgenizi inceledikten sonra tercüme ücreti ve tahmini teslim süresi hakkında bilgilendirme yaparak süreci başlatır.',
+        num: '3',
+        title: 'Hızlı Teklif ve Süreç Başlangıcı',
+        desc: 'Ekibimiz belgenizi inceleyip ücret ve teslim süresini paylaşarak noter onaylı tercüme sürecini başlatır.',
       },
     ],
-    whatsappCta: 'Belge Gönder',
-    whatsappSublabel: 'WhatsApp Hattımız',
-    whatsappMessage:
-      'Merhaba, Nida Tercüme Bürosu üzerinden belge tercümesi hakkında bilgi ve fiyat teklifi almak istiyorum.',
-  },
-  testimonials: {
-    heading: 'Müşteri Yorumları',
-    subtitle: 'Bizi tercih eden müşterilerimizin deneyimleri',
-    prevLabel: 'Önceki yorumlar',
-    nextLabel: 'Sonraki yorumlar',
-    dotLabel: 'Yorum sayfası',
-    items: [
+    sendWhatsAppCta: 'WhatsApp ile Belge Gönder',
+    getQuoteWhatsAppCta: 'WhatsApp ile Teklif Al',
+    faqTitle: 'Sıkça Sorulan Sorular',
+    faqs: [
       {
-        id: 1,
-        quote:
-          'Şirket kuruluş evraklarımızın noter onaylı tercümesini tam söz verilen saatte tamamladılar. Ekip son derece ilgili ve profesyoneldi.',
-        author: 'Zeynep K.',
-        service: 'Noter Onaylı Tercüme',
+        q: 'Ofise gelmeden belge gönderebilir miyim?',
+        a: 'Evet. Belgenizin net bir fotoğrafını veya taramasını WhatsApp hattımıza göndererek fiyat ve teslim süresi bilgisi alabilirsiniz.',
       },
       {
-        id: 2,
-        quote:
-          'Akademik belgelerim ve diploma denklik evraklarım için WhatsApp üzerinden hızlıca destek aldım. Hatasız ve çok özenli bir hizmetti.',
-        author: 'Mustafa A.',
-        service: 'Yeminli Tercüme',
+        q: 'Noter onaylı tercüme ne kadar sürede tamamlanır?',
+        a: 'Standart tek sayfalık resmi belgeler genellikle aynı iş günü içinde yeminli tercüman tarafından çevrilir ve noter tasdiki yapılır.',
       },
       {
-        id: 3,
-        quote:
-          'Kurumsal sözleşmelerimizin ve ticari yazışmalarımızın tercümesini yıllardır güvenle kendilerine emanet ediyoruz.',
-        author: 'John D.',
-        service: 'Hukuki ve Ticari Tercüme',
-      },
-      {
-        id: 4,
-        quote:
-          'Tapu ve noter işlemlerimiz sırasında sundukları destek sayesinde tüm süreci sorunsuz ve hızlı şekilde tamamladık.',
-        author: 'Elif Y.',
-        service: 'Resmi Belge Tercümesi',
-      },
-      {
-        id: 5,
-        quote:
-          'Resmi belgelerimin Arapça-Türkçe yeminli tercümesi ve noter tasdik süreci beklediğimden çok daha kısa sürede hazırlandı.',
-        author: 'Ahmed H.',
-        service: 'Yeminli Tercüme',
-      },
-      {
-        id: 6,
-        quote:
-          'Gizlilik konusundaki hassasiyetleri ve hukuki terimlerdeki doğrulukları nedeniyle her zaman ilk tercihimiz Nida Tercüme.',
-        author: 'Elena S.',
-        service: 'Hukuki Tercüme',
+        q: 'Hangi dillerde hizmet veriyorsunuz?',
+        a: 'İngilizce, Almanca, Arapça, Farsça, Fransızca, Rusça, İspanyolca ve diğer tüm dünya dillerinde yeminli ve noter onaylı tercüme sunuyoruz.',
       },
     ],
+    aboutDetailsTitle: 'NOVATER Kurumsal Yaklaşımımız',
+    aboutHighlights: [
+      'Deneyimli ve alanında uzman yeminli tercüman kadrosu',
+      'Tüm belgeleriniz için tam gizlilik ve veri güvenliği',
+      'Noter, apostil ve konsolosluk onay süreçlerinde uçtan uca destek',
+      'Sultanbeyli / İstanbul merkezli hızlı ve zamanında teslimat',
+    ],
   },
-  footer: {
-    companyHeading: 'NİDA',
-    companyDescription: 'Noter Onaylı ve Yeminli Tercüme Hizmetleri',
-    phoneValue: '+90 (5XX) XXX XX XX',
-    emailValue: 'info@nida-translation.example',
-    city: 'İstanbul / Türkiye',
-    addressPlaceholder:
-      '[Örnek Büro Adresi: Örnek Mah. Örnek Cad. No: XX, İstanbul / Türkiye]',
-    signature: 'Nida. Her dilde yanınızda',
-    mapTitle: 'İstanbul, Türkiye Konum Haritası',
-    copyright: '© 2026 Nida Tercüme Hizmetleri. Tüm hakları saklıdır.',
+  languageSwitcher: {
+    buttonAria: 'Dil seçin',
+    title: 'Dilinizi Seçin',
+    searchPlaceholder: 'Dil ara...',
+    recentLabel: 'Son Seçilen Diller',
+    allLabel: 'Tüm Dünya Dilleri',
+    noResults: 'Aramanızla eşleşen dil bulunamadı.',
+    verifiedBadge: 'Tam Çeviri',
+    fallbackBadge: 'Yedek Dil',
+    fallbackNotice:
+      'Seçilen dil için yedek çeviri gösterilmektedir. Çeviri API entegrasyonuna hazırdır.',
   },
 };
 

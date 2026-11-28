@@ -1,5 +1,5 @@
 import { Mail, MapPin, Phone } from 'lucide-react';
-import { NOVATER_DATA } from '../data/novaterContent';
+import { useLanguage } from '../context/useLanguage';
 import {
   InstagramIcon,
   LinkedInIcon,
@@ -9,6 +9,8 @@ import {
 import '../styles/Footer.css';
 
 export default function Footer({ onOpenModal }) {
+  const { t } = useLanguage();
+
   const scrollTo = (event, id) => {
     event.preventDefault();
     document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
@@ -26,21 +28,19 @@ export default function Footer({ onOpenModal }) {
           >
             <NovaterLogo light className="footer-brand-logo" />
             <span className="footer-brand-text">
-              <span className="footer-brand-name">{NOVATER_DATA.brand.name}</span>
-              <span className="footer-brand-sub">
-                {NOVATER_DATA.brand.tagline}
-              </span>
+              <span className="footer-brand-name">{t.brand.name}</span>
+              <span className="footer-brand-sub">{t.brand.tagline}</span>
             </span>
           </a>
 
           {/* 2. Navigation Links separated by | */}
-          <nav className="footer-nav" aria-label="Alt menü">
+          <nav className="footer-nav" aria-label="Footer navigation">
             <a
               href="#home"
               className="footer-nav-link"
               onClick={(e) => scrollTo(e, 'home')}
             >
-              {NOVATER_DATA.nav.home}
+              {t.nav.home}
             </a>
             <span className="footer-nav-sep">|</span>
             <a
@@ -48,7 +48,7 @@ export default function Footer({ onOpenModal }) {
               className="footer-nav-link"
               onClick={(e) => scrollTo(e, 'services')}
             >
-              {NOVATER_DATA.nav.services}
+              {t.nav.services}
             </a>
             <span className="footer-nav-sep">|</span>
             <a
@@ -56,7 +56,7 @@ export default function Footer({ onOpenModal }) {
               className="footer-nav-link"
               onClick={(e) => scrollTo(e, 'corporate')}
             >
-              {NOVATER_DATA.nav.about}
+              {t.nav.about}
             </a>
             <span className="footer-nav-sep">|</span>
             <button
@@ -64,29 +64,31 @@ export default function Footer({ onOpenModal }) {
               className="footer-nav-link"
               onClick={() => onOpenModal('quote')}
             >
-              {NOVATER_DATA.nav.contact}
+              {t.nav.contact}
             </button>
           </nav>
 
           {/* 3. Contact Items with Icons */}
           <div className="footer-inline-contacts">
             <a
-              href={NOVATER_DATA.footer.phoneHref}
+              href={t.footer.phoneHref}
               className="footer-inline-item"
+              dir="ltr"
             >
               <Phone size={12} aria-hidden="true" />
-              <span>{NOVATER_DATA.footer.phone}</span>
+              <span>{t.footer.phone}</span>
             </a>
             <a
-              href={`mailto:${NOVATER_DATA.footer.email}`}
+              href={`mailto:${t.footer.email}`}
               className="footer-inline-item"
+              dir="ltr"
             >
               <Mail size={12} aria-hidden="true" />
-              <span>{NOVATER_DATA.footer.email}</span>
+              <span>{t.footer.email}</span>
             </a>
             <span className="footer-inline-item">
               <MapPin size={12} aria-hidden="true" />
-              <span>{NOVATER_DATA.footer.location}</span>
+              <span>{t.footer.location}</span>
             </span>
           </div>
 
@@ -116,7 +118,7 @@ export default function Footer({ onOpenModal }) {
                 <LinkedInIcon size={13} />
               </a>
               <a
-                href={NOVATER_DATA.footer.whatsappHref}
+                href={t.footer.whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="footer-social-link"
@@ -126,7 +128,7 @@ export default function Footer({ onOpenModal }) {
               </a>
             </div>
             <span className="footer-nav-sep">|</span>
-            <span className="footer-motto">{NOVATER_DATA.footer.motto}</span>
+            <span className="footer-motto">{t.footer.motto}</span>
           </div>
         </div>
       </div>

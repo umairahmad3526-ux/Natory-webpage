@@ -1,10 +1,12 @@
 import { ArrowRight } from 'lucide-react';
 import heroBg from '../assets/images/hero-globe.jpg';
-import { NOVATER_DATA } from '../data/novaterContent';
+import { useLanguage } from '../context/useLanguage';
 import { WhatsAppIcon } from './BrandGraphics';
 import '../styles/Hero.css';
 
 export default function Hero() {
+  const { t } = useLanguage();
+
   const scrollToServices = (event) => {
     event.preventDefault();
     document.getElementById('services')?.scrollIntoView({ behavior: 'smooth' });
@@ -21,21 +23,20 @@ export default function Hero() {
       <div className="container hero-inner">
         <div className="hero-content">
           <div className="hero-eyebrow">
-            <span>{NOVATER_DATA.brand.eyebrow}</span>
+            <span>{t.brand.eyebrow}</span>
             <span className="hero-eyebrow-line" aria-hidden="true" />
           </div>
 
           <h1 className="hero-heading">
-            {NOVATER_DATA.hero.headingLine1}
+            {t.hero.headingLine1}
             <br />
-            <em>{NOVATER_DATA.hero.headingItalic}</em>{' '}
-            {NOVATER_DATA.hero.headingRegularEnd}
+            <em>{t.hero.headingItalic}</em> {t.hero.headingRegularEnd}
           </h1>
 
           <p className="hero-subtitle">
-            {NOVATER_DATA.hero.subtitleLine1}
+            {t.hero.subtitleLine1}
             <br />
-            {NOVATER_DATA.hero.subtitleLine2}
+            {t.hero.subtitleLine2}
           </p>
 
           <div className="hero-actions">
@@ -44,17 +45,17 @@ export default function Hero() {
               className="hero-btn hero-btn-primary"
               onClick={scrollToServices}
             >
-              <span>{NOVATER_DATA.hero.primaryCta}</span>
+              <span>{t.hero.primaryCta}</span>
               <ArrowRight size={15} aria-hidden="true" />
             </a>
             <a
-              href={NOVATER_DATA.footer.whatsappHref}
+              href={t.footer.whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
               className="hero-btn hero-btn-secondary"
             >
               <WhatsAppIcon size={16} />
-              <span>{NOVATER_DATA.hero.secondaryCta}</span>
+              <span>{t.hero.secondaryCta}</span>
             </a>
           </div>
         </div>
@@ -86,9 +87,7 @@ export default function Hero() {
             strokeWidth="1.5"
           />
         </svg>
-        <span className="hero-ribbon-text">
-          {NOVATER_DATA.hero.diagonalQuote}
-        </span>
+        <span className="hero-ribbon-text">{t.hero.diagonalQuote}</span>
       </div>
     </section>
   );

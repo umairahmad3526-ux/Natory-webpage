@@ -1,209 +1,172 @@
 const en = {
   meta: {
-    pageTitle: 'Nida Translation Services | Sworn & Notarized Translation',
+    pageTitle: 'NOVATER | Notarised Translation Services',
   },
   brand: {
-    name: 'NIDA',
-    tagline: 'NOTARIZED TRANSLATION SERVICES',
-    eyebrow: 'NIDA TRANSLATION SERVICES',
+    name: 'NOVATER',
+    tagline: 'NOTARISED TRANSLATION SERVICES',
+    eyebrow: 'NOVATER TRANSLATION SERVICES',
   },
   topBar: {
-    workingHoursLabel: 'Mon – Fri',
-    workingHoursValue: '09:00 - 17:00',
-    location: 'Istanbul / Turkey',
-    phone: '+90 (5XX) XXX XX XX',
+    location: 'Sultanbeyli / Istanbul',
+    workingHours: 'Mon – Fri 09:00 – 18:00',
     quoteCta: 'Get a Quote',
-    languageAriaLabel: 'Select language',
   },
   nav: {
     home: 'Home',
     services: 'Our Services',
-    corporate: 'About Us',
+    about: 'About Us',
     faq: 'FAQ',
     contact: 'Contact',
     quoteCta: 'Get a Quote',
-    menuOpenLabel: 'Open navigation menu',
-    menuCloseLabel: 'Close navigation menu',
+    menuLabel: 'Open menu',
+    closeLabel: 'Close',
   },
   hero: {
-    headingPrefix: 'A reliable bridge',
+    headingLine1: 'A trusted bridge',
     headingItalic: 'across',
-    headingSuffix: 'languages.',
-    description:
-      'With our notarized translation services, we deliver trusted accuracy for your documents and seamless clarity in your communication.',
+    headingRegularEnd: 'languages.',
+    subtitleLine1: 'With our notarised translation services,',
+    subtitleLine2:
+      'we deliver reliability for your documents and continuity in your communication.',
     primaryCta: 'Explore Our Services',
     secondaryCta: 'Contact via WhatsApp',
-    ribbonQuote: 'By your side,\nin every language',
+    diagonalQuote: 'With you in every language,\nat every step',
   },
   services: {
     heading: 'Our Services',
-    subtitle: 'Comprehensive sworn and notarized translation solutions in all languages',
     items: [
       {
         id: 'notarized',
-        title: 'Notarized Translation',
+        title: 'Notarised\nTranslation',
+        plainTitle: 'Notarised Translation',
         description:
-          'Translation and full notary certification handling for official institutional submissions.',
+          'Diplomas, powers of attorney, contracts, and identity documents for official institutions are translated by our sworn translators with complete notary certification handling.',
       },
       {
         id: 'sworn',
-        title: 'Sworn Translation',
+        title: 'Sworn\nTranslation',
+        plainTitle: 'Sworn Translation',
         description:
-          'Legally valid translations signed and stamped by our certified sworn translators.',
+          'Internationally valid translations signed and stamped by our certified sworn translators for consulates, public authorities, and corporate filings.',
       },
       {
         id: 'academic',
-        title: 'Academic Translation',
+        title: 'Academic\nTranslation',
+        plainTitle: 'Academic Translation',
         description:
-          'Diplomas, transcripts, research papers, and equivalency records translated with scholarly precision.',
+          'Undergraduate and graduate diplomas, transcripts, theses, research articles, and equivalency documents translated with strict academic terminology.',
       },
       {
         id: 'legalCommercial',
-        title: 'Legal & Commercial Translation',
+        title: 'Legal & Commercial\nTranslation',
+        plainTitle: 'Legal & Commercial Translation',
         description:
-          'Contracts, powers of attorney, company filings, and corporate documents handled by legal specialists.',
+          'Corporate contracts, trade registry gazettes, court rulings, and powers of attorney translated by specialists fluent in legal terminology.',
       },
       {
         id: 'official',
-        title: 'Official Document Translation',
+        title: 'Official Document\nTranslation',
+        plainTitle: 'Official Document Translation',
         description:
-          'Fast, accurate translation for passports, IDs, civil registry extracts, and visa files.',
+          'Fast and accurate translation solutions for passports, civil registry records, residence permits, birth certificates, and visa paperwork.',
       },
       {
-        id: 'worldLanguages',
-        title: 'World Languages Translation',
+        id: 'otherLanguages',
+        title: 'Other Language\nPairs',
+        plainTitle: 'Other Language Pairs',
         description:
-          'Professional support in Turkish, English, Arabic, German, French, Russian, Urdu, Spanish, and more.',
+          'Bidirectional professional translation support across Turkish, English, German, Arabic, Persian, French, Russian, Urdu, Spanish, and worldwide languages.',
       },
     ],
   },
-  whyChooseUs: {
-    aboutEyebrow: 'ABOUT US',
-    aboutHeading: 'Professional, reliable, and solution-oriented.',
-    aboutDescription:
-      'At Nida, we prioritize quality, accuracy, and client satisfaction in every notarized translation. We stand by you for all official and personal documents across every language.',
-    aboutCta: 'Learn More',
-    whyHeading: 'Why NIDA?',
-    pillars: [
-      { id: 'trusted', label: 'Reliable Service' },
-      { id: 'fast', label: 'Fast Delivery' },
-      { id: 'support', label: 'Professional Support' },
-      { id: 'standards', label: 'International Standards' },
+  about: {
+    eyebrow: 'ABOUT US',
+    heading: 'Professional, reliable, and solution-oriented.',
+    body: 'At NOVATER, we prioritise quality, accuracy, and client satisfaction in notarised translation services. We are by your side for your official and personal documents in all languages.',
+    cta: 'Learn More',
+  },
+  whyNovater: {
+    heading: 'Why NOVATER?',
+    features: [
+      { id: 'trusted', label: 'Reliable\nService' },
+      { id: 'fast', label: 'Fast\nDelivery' },
+      { id: 'support', label: 'Professional\nSupport' },
+      { id: 'standards', label: 'International\nStandards' },
     ],
   },
   ctaBanner: {
     heading: 'Reach out to us for your translation needs.',
     subtitle:
-      'Fill out the submission steps for a fast quote or get in touch with our office.',
+      'Fill out the request steps for a fast quote or get in touch with our team.',
     button: 'Go to Contact Page',
   },
-  faq: {
-    heading: 'Frequently Asked Questions',
-    items: [
+  footer: {
+    phone: '+92 3449993526',
+    phoneHref: 'tel:+923449993526',
+    email: 'info@novater.com.tr',
+    location: 'Sultanbeyli / Istanbul',
+    motto: 'Novater. With you in every language. ♡',
+    whatsappHref:
+      'https://wa.me/923449993526?text=Hello%2C%20I%20would%20like%20to%20request%20a%20quote%20from%20NOVATER%20Translation%20Services.',
+  },
+  modal: {
+    quoteTitle: 'Fast Quote & Document Submission',
+    quoteSubtitle:
+      'Send your documents via WhatsApp or our communication channels without visiting our office to receive an instant price and turnaround estimate.',
+    steps: [
       {
-        q: 'Can I send documents without visiting the office?',
-        a: 'Yes. Simply send a clear scan or photo of your document via WhatsApp to receive an instant quote and turnaround estimate.',
+        num: '1',
+        title: 'Prepare a Clear Image of Your Document',
+        desc: 'Take a clear, legible photograph or prepare a scanned copy of your document.',
       },
       {
-        q: 'How long does notarized translation take?',
-        a: 'Standard single-page documents are usually translated by our sworn translators and notarized within the same business day.',
+        num: '2',
+        title: 'Send via WhatsApp or Email',
+        desc: 'Send your document to our WhatsApp line +92 3449993526 or email info@novater.com.tr.',
+      },
+      {
+        num: '3',
+        title: 'Fast Quote & Process Start',
+        desc: 'Our team reviews your document, provides fee and delivery details, and starts the notarised translation process.',
+      },
+    ],
+    sendWhatsAppCta: 'Send Document via WhatsApp',
+    getQuoteWhatsAppCta: 'Get Quote via WhatsApp',
+    faqTitle: 'Frequently Asked Questions',
+    faqs: [
+      {
+        q: 'Can I submit documents without visiting the office?',
+        a: 'Yes. Send a clear photograph or scan to our WhatsApp line to receive instant pricing and estimated completion time.',
+      },
+      {
+        q: 'How long does a notarised translation take?',
+        a: 'Standard single-page official documents are usually translated by a sworn translator and notarised within the same business day.',
       },
       {
         q: 'Which languages do you support?',
-        a: 'We offer sworn and notarized translations in Turkish, English, Arabic, German, French, Russian, Urdu, Spanish, and dozens of other languages.',
+        a: 'We provide sworn and notarised translations in English, German, Arabic, Persian, French, Russian, Spanish, and worldwide languages.',
       },
     ],
-  },
-  documentSubmission: {
-    heading: 'Document Submission Procedure',
-    intro:
-      'You can quickly start the translation process of your documents without coming to our office. Simply follow the steps below.',
-    steps: [
-      {
-        number: '1',
-        title: 'Take a View of Your Document',
-        description: 'Prepare a scanned copy or a clear, legible photograph.',
-      },
-      {
-        number: '2',
-        title: 'Send Your Document',
-        description:
-          'Send your document through WhatsApp or our available communication channel.',
-      },
-      {
-        number: '3',
-        title: "Let's Start the Process",
-        description:
-          'Our team reviews the document and provides clear information about translation fees and estimated completion time.',
-      },
-    ],
-    whatsappCta: 'Send Document',
-    whatsappSublabel: 'Our WhatsApp Line',
-    whatsappMessage:
-      'Hello, I would like to submit a document to Nida Translation Office and receive a quote.',
-  },
-  testimonials: {
-    heading: 'Customer Reviews',
-    subtitle: 'Experiences of our customers who chose us',
-    prevLabel: 'Previous reviews',
-    nextLabel: 'Next reviews',
-    dotLabel: 'Review page',
-    items: [
-      {
-        id: 1,
-        quote:
-          'They completed the notarized translation for our company formation documents right on time. A truly competent and attentive team.',
-        author: 'Zeynep K.',
-        service: 'Notarized Translation',
-      },
-      {
-        id: 2,
-        quote:
-          'Their guidance for my diploma equivalency and academic documents via WhatsApp was seamless. Fast, accurate, and dependable service.',
-        author: 'Mustafa A.',
-        service: 'Sworn Translation',
-      },
-      {
-        id: 3,
-        quote:
-          'They have delivered the translations of our corporate agreements and commercial filings on time and accurately for years.',
-        author: 'John D.',
-        service: 'Legal & Commercial Translation',
-      },
-      {
-        id: 4,
-        quote:
-          'Thanks to their support during our notary and property title deed procedures, everything went smoothly without any delays.',
-        author: 'Elif Y.',
-        service: 'Official Document Translation',
-      },
-      {
-        id: 5,
-        quote:
-          'My official documents were translated and notarized much faster than I expected, with impeccable attention to legal terminology.',
-        author: 'Ahmed H.',
-        service: 'Sworn Translation',
-      },
-      {
-        id: 6,
-        quote:
-          'Their strict commitment to confidentiality and precision in legal wording makes Nida Translation Office our first choice.',
-        author: 'Elena S.',
-        service: 'Legal Translation',
-      },
+    aboutDetailsTitle: 'Our Corporate Approach at NOVATER',
+    aboutHighlights: [
+      'Experienced sworn translators specialised in official terminology',
+      'Strict confidentiality and data protection for all your documents',
+      'End-to-end assistance for notary, apostille, and consulate legalisation',
+      'Prompt and punctual delivery from our Sultanbeyli / Istanbul office',
     ],
   },
-  footer: {
-    companyHeading: 'NIDA',
-    companyDescription: 'Notarized & Sworn Translation Services',
-    phoneValue: '+90 (5XX) XXX XX XX',
-    emailValue: 'info@nida-translation.example',
-    city: 'Istanbul / Turkey',
-    addressPlaceholder:
-      '[Office Address Placeholder: Sample District, Sample Street No: XX, Istanbul, Turkey]',
-    signature: 'Nida. With you in every language',
-    mapTitle: 'Istanbul, Turkey Location Map',
-    copyright: '© 2026 Nida Translation Services. All rights reserved.',
+  languageSwitcher: {
+    buttonAria: 'Select language',
+    title: 'Select Your Language',
+    searchPlaceholder: 'Search languages...',
+    recentLabel: 'Recently Selected',
+    allLabel: 'All World Languages',
+    noResults: 'No languages match your search.',
+    verifiedBadge: 'Verified',
+    fallbackBadge: 'Fallback',
+    fallbackNotice:
+      'Showing verified fallback translation; ready for dynamic translation API integration.',
   },
 };
 

@@ -1,15 +1,17 @@
 import { useEffect } from 'react';
 import { CheckCircle2, X } from 'lucide-react';
-import { NOVATER_DATA } from '../data/novaterContent';
+import { useLanguage } from '../context/useLanguage';
 import { WhatsAppIcon } from './BrandGraphics';
 import '../styles/Modal.css';
 
 export default function InfoModal({
   activeTab,
-  selectedService,
+  selectedServiceId,
   onSelectTab,
   onClose,
 }) {
+  const { t } = useLanguage();
+
   useEffect(() => {
     if (!activeTab) return undefined;
     const handleKey = (e) => {
@@ -20,6 +22,10 @@ export default function InfoModal({
   }, [activeTab, onClose]);
 
   if (!activeTab) return null;
+
+  const selectedService = selectedServiceId
+    ? t.services.items.find((item) => item.id === selectedServiceId)
+    : null;
 
   return (
     <div
@@ -38,21 +44,21 @@ export default function InfoModal({
               className={`modal-tab ${activeTab === 'quote' ? 'is-active' : ''}`}
               onClick={() => onSelectTab('quote')}
             >
-              {NOVATER_DATA.nav.quoteCta}
+              {t.nav.quoteCta}
             </button>
             <button
               type="button"
               className={`modal-tab ${activeTab === 'faq' ? 'is-active' : ''}`}
               onClick={() => onSelectTab('faq')}
             >
-              {NOVATER_DATA.nav.faq}
+              {t.nav.faq}
             </button>
             <button
               type="button"
               className={`modal-tab ${activeTab === 'about' ? 'is-active' : ''}`}
               onClick={() => onSelectTab('about')}
             >
-              {NOVATER_DATA.nav.about}
+              {t.nav.about}
             </button>
           </div>
 
@@ -60,7 +66,7 @@ export default function InfoModal({
             type="button"
             className="modal-close-btn"
             onClick={onClose}
-            aria-label="Kapat"
+            aria-label={t.nav.closeLabel}
           >
             <X size={17} aria-hidden="true" />
           </button>
@@ -72,13 +78,13 @@ export default function InfoModal({
             <p className="modal-subtitle">{selectedService.description}</p>
             <div className="modal-wa-wrap">
               <a
-                href={NOVATER_DATA.footer.whatsappHref}
+                href={t.footer.whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="modal-wa-btn"
               >
                 <WhatsAppIcon size={17} />
-                <span>WhatsApp ile Teklif Al</span>
+                <span>{t.modal.getQuoteWhatsAppCta}</span>
               </a>
             </div>
           </div>
@@ -86,11 +92,11 @@ export default function InfoModal({
 
         {activeTab === 'quote' && (
           <div>
-            <h2 className="modal-title">{NOVATER_DATA.modal.quoteTitle}</h2>
-            <p className="modal-subtitle">{NOVATER_DATA.modal.quoteSubtitle}</p>
+            <h2 className="modal-title">{t.modal.quoteTitle}</h2>
+            <p className="modal-subtitle">{t.modal.quoteSubtitle}</p>
 
             <ol className="modal-steps">
-              {NOVATER_DATA.modal.steps.map((step) => (
+              {t.modal.steps.map((step) => (
                 <li key={step.num} className="modal-step">
                   <span className="modal-step-num" aria-hidden="true">
                     {step.num}
@@ -105,13 +111,13 @@ export default function InfoModal({
 
             <div className="modal-wa-wrap">
               <a
-                href={NOVATER_DATA.footer.whatsappHref}
+                href={t.footer.whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="modal-wa-btn"
               >
                 <WhatsAppIcon size={17} />
-                <span>WhatsApp ile Belge Gönder</span>
+                <span>{t.modal.sendWhatsAppCta}</span>
               </a>
             </div>
           </div>
@@ -119,9 +125,9 @@ export default function InfoModal({
 
         {activeTab === 'faq' && (
           <div>
-            <h2 className="modal-title">{NOVATER_DATA.modal.faqTitle}</h2>
+            <h2 className="modal-title">{t.modal.faqTitle}</h2>
             <div className="faq-list">
-              {NOVATER_DATA.modal.faqs.map((item, idx) => (
+              {t.modal.faqs.map((item, idx) => (
                 <div key={idx} className="faq-item">
                   <h3 className="faq-q">{item.q}</h3>
                   <p className="faq-a">{item.a}</p>
@@ -133,10 +139,10 @@ export default function InfoModal({
 
         {activeTab === 'about' && (
           <div>
-            <h2 className="modal-title">{NOVATER_DATA.modal.aboutDetailsTitle}</h2>
-            <p className="modal-subtitle">{NOVATER_DATA.about.body}</p>
+            <h2 className="modal-title">{t.modal.aboutDetailsTitle}</h2>
+            <p className="modal-subtitle">{t.about.body}</p>
             <ul className="about-highlights-list">
-              {NOVATER_DATA.modal.aboutHighlights.map((highlight, idx) => (
+              {t.modal.aboutHighlights.map((highlight, idx) => (
                 <li key={idx} className="about-highlight-row">
                   <CheckCircle2 size={17} aria-hidden="true" />
                   <span>{highlight}</span>

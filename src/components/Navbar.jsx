@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { ArrowRight, ChevronDown, Menu, X } from 'lucide-react';
-import { NOVATER_DATA } from '../data/novaterContent';
+import { useLanguage } from '../context/useLanguage';
 import { NovaterLogo } from './BrandGraphics';
 import '../styles/Navbar.css';
 
 export default function Navbar({ onOpenModal, onSelectService }) {
+  const { t } = useLanguage();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isServicesOpen, setIsServicesOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
@@ -58,12 +59,12 @@ export default function Navbar({ onOpenModal, onSelectService }) {
         >
           <NovaterLogo className="brand-logo-svg" />
           <span className="brand-text-wrap">
-            <span className="brand-name">{NOVATER_DATA.brand.name}</span>
-            <span className="brand-tagline">{NOVATER_DATA.brand.tagline}</span>
+            <span className="brand-name">{t.brand.name}</span>
+            <span className="brand-tagline">{t.brand.tagline}</span>
           </span>
         </a>
 
-        <nav className="navbar-center" aria-label="Ana menü">
+        <nav className="navbar-center" aria-label="Main navigation">
           <ul className="navbar-links">
             <li>
               <a
@@ -71,7 +72,7 @@ export default function Navbar({ onOpenModal, onSelectService }) {
                 className={`navbar-link ${activeSection === 'home' ? 'is-active' : ''}`}
                 onClick={(e) => scrollTo(e, 'home')}
               >
-                {NOVATER_DATA.nav.home}
+                {t.nav.home}
               </a>
             </li>
 
@@ -82,13 +83,13 @@ export default function Navbar({ onOpenModal, onSelectService }) {
                 aria-expanded={isServicesOpen}
                 onClick={() => setIsServicesOpen((prev) => !prev)}
               >
-                <span>{NOVATER_DATA.nav.services}</span>
+                <span>{t.nav.services}</span>
                 <ChevronDown size={14} aria-hidden="true" />
               </button>
 
               {isServicesOpen && (
                 <ul className="navbar-dropdown-menu">
-                  {NOVATER_DATA.services.items.map((svc) => (
+                  {t.services.items.map((svc) => (
                     <li key={svc.id}>
                       <button
                         type="button"
@@ -112,7 +113,7 @@ export default function Navbar({ onOpenModal, onSelectService }) {
                 className={`navbar-link ${activeSection === 'corporate' ? 'is-active' : ''}`}
                 onClick={(e) => scrollTo(e, 'corporate')}
               >
-                {NOVATER_DATA.nav.about}
+                {t.nav.about}
               </a>
             </li>
 
@@ -122,7 +123,7 @@ export default function Navbar({ onOpenModal, onSelectService }) {
                 className="navbar-link"
                 onClick={() => onOpenModal('faq')}
               >
-                {NOVATER_DATA.nav.faq}
+                {t.nav.faq}
               </button>
             </li>
 
@@ -132,7 +133,7 @@ export default function Navbar({ onOpenModal, onSelectService }) {
                 className="navbar-link"
                 onClick={() => onOpenModal('quote')}
               >
-                {NOVATER_DATA.nav.contact}
+                {t.nav.contact}
               </button>
             </li>
           </ul>
@@ -144,7 +145,7 @@ export default function Navbar({ onOpenModal, onSelectService }) {
             className="navbar-quote-btn"
             onClick={() => onOpenModal('quote')}
           >
-            <span>{NOVATER_DATA.nav.quoteCta}</span>
+            <span>{t.nav.quoteCta}</span>
             <ArrowRight size={14} aria-hidden="true" />
           </button>
 
@@ -152,7 +153,7 @@ export default function Navbar({ onOpenModal, onSelectService }) {
             type="button"
             className="navbar-toggle"
             aria-expanded={isMobileMenuOpen}
-            aria-label="Menü"
+            aria-label={t.nav.menuLabel}
             onClick={() => setIsMobileMenuOpen((prev) => !prev)}
           >
             {isMobileMenuOpen ? <X size={20} /> : <Menu size={20} />}
@@ -168,7 +169,7 @@ export default function Navbar({ onOpenModal, onSelectService }) {
               className="mobile-menu-link"
               onClick={(e) => scrollTo(e, 'home')}
             >
-              {NOVATER_DATA.nav.home}
+              {t.nav.home}
             </a>
           </li>
           <li>
@@ -177,7 +178,7 @@ export default function Navbar({ onOpenModal, onSelectService }) {
               className="mobile-menu-link"
               onClick={(e) => scrollTo(e, 'services')}
             >
-              {NOVATER_DATA.nav.services}
+              {t.nav.services}
             </a>
           </li>
           <li>
@@ -186,7 +187,7 @@ export default function Navbar({ onOpenModal, onSelectService }) {
               className="mobile-menu-link"
               onClick={(e) => scrollTo(e, 'corporate')}
             >
-              {NOVATER_DATA.nav.about}
+              {t.nav.about}
             </a>
           </li>
           <li>
@@ -198,7 +199,7 @@ export default function Navbar({ onOpenModal, onSelectService }) {
                 onOpenModal('faq');
               }}
             >
-              {NOVATER_DATA.nav.faq}
+              {t.nav.faq}
             </button>
           </li>
           <li>
@@ -210,7 +211,7 @@ export default function Navbar({ onOpenModal, onSelectService }) {
                 onOpenModal('quote');
               }}
             >
-              {NOVATER_DATA.nav.contact}
+              {t.nav.contact}
             </button>
           </li>
           <li>
@@ -222,7 +223,7 @@ export default function Navbar({ onOpenModal, onSelectService }) {
                 onOpenModal('quote');
               }}
             >
-              <span>{NOVATER_DATA.nav.quoteCta}</span>
+              <span>{t.nav.quoteCta}</span>
               <ArrowRight size={14} aria-hidden="true" />
             </button>
           </li>
