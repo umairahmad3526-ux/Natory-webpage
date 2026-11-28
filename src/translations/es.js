@@ -1,61 +1,116 @@
 const es = {
   meta: {
-    pageTitle: 'Oficina de Traducción Nida | Traducción Jurada y Notarial',
+    pageTitle: 'Servicios de Traducción Nida | Traducción Jurada y Notarial',
   },
   brand: {
-    name: 'NIDA TRADUCCIÓN',
-    tagline: 'OFICINA DE TRADUCCIÓN JURADA Y NOTARIAL',
+    name: 'NIDA',
+    tagline: 'SERVICIOS DE TRADUCCIÓN NOTARIAL',
+    eyebrow: 'SERVICIOS DE TRADUCCIÓN NIDA',
   },
   topBar: {
-    workingHoursLabel: 'Horario',
+    workingHoursLabel: 'Lun – Vie',
     workingHoursValue: '09:00 - 17:00',
-    location: 'Estambul, Turquía',
+    location: 'Estambul / Turquía',
     phone: '+90 (5XX) XXX XX XX',
+    quoteCta: 'Solicitar presupuesto',
     languageAriaLabel: 'Seleccionar idioma',
   },
   nav: {
     home: 'Inicio',
     services: 'Nuestros Servicios',
-    corporate: 'Corporativo',
-    documentSubmission: 'Envío de Documentos',
+    corporate: 'Sobre Nosotros',
+    faq: 'Preguntas Frecuentes',
     contact: 'Contacto',
+    quoteCta: 'Solicitar presupuesto',
     menuOpenLabel: 'Abrir menú de navegación',
     menuCloseLabel: 'Cerrar menú de navegación',
   },
   hero: {
-    heading: 'Servicios de Traducción Jurada con Estándares Internacionales',
+    headingPrefix: 'Un puente',
+    headingItalic: 'confiable',
+    headingSuffix: 'entre idiomas.',
     description:
-      'La Oficina de Traducción Nida ofrece soluciones de traducción con validez legal, confiables y confidenciales para sus documentos oficiales, contratos comerciales y estudios académicos.',
-    primaryCta: 'Crear Solicitud de Traducción',
-    secondaryCta: 'Contactar con Nuestra Oficina',
+      'Con nuestros servicios de traducción notarial, garantizamos seguridad en sus documentos y fluidez continua en su comunicación.',
+    primaryCta: 'Explorar Servicios',
+    secondaryCta: 'Contacto por WhatsApp',
+    ribbonQuote: 'En cada idioma,\na su lado en cada paso',
   },
   services: {
     heading: 'Nuestros Servicios',
-    subtitle: 'Nuestras soluciones integrales y profesionales de traducción',
+    subtitle: 'Soluciones integrales de traducción jurada y notarial en todos los idiomas',
     items: [
-      {
-        id: 'sworn',
-        title: 'Traducción Jurada',
-        description:
-          'Sus documentos dirigidos a instituciones oficiales, organismos y consulados son traducidos con rigor por nuestros traductores jurados.',
-      },
       {
         id: 'notarized',
         title: 'Traducción Notarial',
         description:
-          'Diplomas, poderes notariales, contratos y documentos de identidad se traducen al turco u otros idiomas con una gestión meticulosa de la certificación notarial.',
+          'Traducción y gestión integral de la certificación ante notario para trámites oficiales.',
       },
       {
-        id: 'commercialLegal',
-        title: 'Traducción Comercial y Legal',
+        id: 'sworn',
+        title: 'Traducción Jurada',
         description:
-          'Documentos societarios, registros mercantiles, resoluciones judiciales y contratos son traducidos por nuestro equipo experto en terminología jurídica.',
+          'Traducciones firmadas y selladas por traductores jurados con plena validez legal.',
       },
       {
-        id: 'interpretation',
-        title: 'Interpretación Oral',
+        id: 'academic',
+        title: 'Traducción Académica',
         description:
-          'Eliminamos las barreras lingüísticas con apoyo de interpretación consecutiva y de enlace durante sus reuniones, conferencias, trámites notariales y registrales.',
+          'Diplomas, expedientes académicos, tesis y homologaciones traducidos con rigor.',
+      },
+      {
+        id: 'legalCommercial',
+        title: 'Traducción Legal y Comercial',
+        description:
+          'Contratos, poderes notariales y documentos mercantiles a cargo de especialistas jurídicos.',
+      },
+      {
+        id: 'official',
+        title: 'Traducción de Documentos Oficiales',
+        description:
+          'Traducción ágil y exacta de pasaportes, identificaciones, actas civiles y visados.',
+      },
+      {
+        id: 'worldLanguages',
+        title: 'Traducción en Idiomas del Mundo',
+        description:
+          'Atención profesional en turco, español, inglés, árabe, alemán, francés, ruso y urdu.',
+      },
+    ],
+  },
+  whyChooseUs: {
+    aboutEyebrow: 'SOBRE NOSOTROS',
+    aboutHeading: 'Profesionales, confiables y orientados a soluciones.',
+    aboutDescription:
+      'En Nida priorizamos la calidad, la precisión y la satisfacción del cliente en cada traducción notarial. Estamos a su lado para sus documentos oficiales y personales en todos los idiomas.',
+    aboutCta: 'Más información',
+    whyHeading: '¿Por qué NIDA?',
+    pillars: [
+      { id: 'trusted', label: 'Servicio Confiable' },
+      { id: 'fast', label: 'Entrega Rápida' },
+      { id: 'support', label: 'Soporte Profesional' },
+      { id: 'standards', label: 'Estándares Internacionales' },
+    ],
+  },
+  ctaBanner: {
+    heading: 'Contáctenos para sus necesidades de traducción.',
+    subtitle:
+      'Envíe su documento para un presupuesto rápido o comuníquese con nuestra oficina en Estambul.',
+    button: 'Ir a Contacto',
+  },
+  faq: {
+    heading: 'Preguntas Frecuentes',
+    items: [
+      {
+        q: '¿Puedo enviar documentos sin acudir a la oficina?',
+        a: 'Sí. Envíe un escaneo o fotografía nítida por WhatsApp para recibir presupuesto y plazo estimado al instante.',
+      },
+      {
+        q: '¿Cuánto tarda una traducción notarial?',
+        a: 'Los documentos estándar de una página suelen traducirse y certificarse ante notario en el mismo día hábil.',
+      },
+      {
+        q: '¿Con qué idiomas trabajan?',
+        a: 'Ofrecemos traducción jurada y notarial en turco, español, inglés, árabe, alemán, francés, ruso, urdu y muchos más.',
       },
     ],
   },
@@ -88,23 +143,6 @@ const es = {
     whatsappMessage:
       'Hola, me gustaría enviar un documento a la Oficina de Traducción Nida para recibir presupuesto y plazo.',
   },
-  whyChooseUs: {
-    heading: '¿Por Qué Elegirnos?',
-    paragraphs: [
-      'En la Oficina de Traducción Nida, con años de experiencia, brindamos servicios de traducción jurada de alta calidad a clientes corporativos y particulares.',
-      'Nuestro objetivo es eliminar las barreras lingüísticas y ofrecer traducciones precisas manteniendo la fidelidad al texto original y la integridad terminológica.',
-    ],
-    highlights: [
-      'Traductores jurados con amplia experiencia y especialización',
-      'Traducciones precisas con total integridad terminológica',
-      'Manejo confidencial de documentos con estricta privacidad',
-      'Servicio rápido y eficiente comprometido con la puntualidad',
-      'Experiencia oficial en trámites ante notarios, apostilla y consulados',
-    ],
-    statValue: '50+',
-    statLabel: 'Valoraciones de Clientes',
-    statSubtext: 'Oficina de Confianza en Estambul',
-  },
   testimonials: {
     heading: 'Reseñas de Clientes',
     subtitle: 'Experiencias de nuestros clientes que confiaron en nosotros',
@@ -131,14 +169,14 @@ const es = {
         quote:
           'Llevamos años confiándoles la traducción de nuestros contratos corporativos y documentos mercantiles con resultados siempre puntuales.',
         author: 'John D.',
-        service: 'Traducción Comercial y Legal',
+        service: 'Traducción Legal y Comercial',
       },
       {
         id: 4,
         quote:
-          'Gracias a su apoyo de interpretación oral durante nuestras gestiones ante notario y registro de propiedad, todo salió sin contratiempos.',
+          'Gracias a su apoyo durante nuestras gestiones ante notario y registro de propiedad, todo salió sin contratiempos.',
         author: 'Elif Y.',
-        service: 'Interpretación Oral',
+        service: 'Traducción de Documentos Oficiales',
       },
       {
         id: 5,
@@ -157,24 +195,16 @@ const es = {
     ],
   },
   footer: {
-    companyHeading: 'NIDA TRADUCCIÓN',
-    companyDescription:
-      'Su Socio de Confianza en Traducción Oficial y Jurada.',
-    contactHeading: 'Información de Contacto',
-    phoneLabel: 'Teléfono',
+    companyHeading: 'NIDA',
+    companyDescription: 'Servicios de Traducción Notarial y Jurada',
     phoneValue: '+90 (5XX) XXX XX XX',
-    whatsappLabel: 'WhatsApp',
-    whatsappValue: '+90 (5XX) XXX XX XX',
-    emailLabel: 'Correo Electrónico',
     emailValue: 'info@nida-translation.example',
-    workingHoursLabel: 'Horario',
-    workingHoursValue: '09:00 - 17:00',
-    locationHeading: 'Ubicación',
-    city: 'Estambul, Turquía',
+    city: 'Estambul / Turquía',
     addressPlaceholder:
-      '[Dirección de ejemplo: Distrito de Ejemplo, Calle Ejemplo N.º XX, Piso X, Estambul, Turquía]',
+      '[Dirección de ejemplo: Distrito de Ejemplo, Calle Ejemplo N.º XX, Estambul, Turquía]',
+    signature: 'Nida. Con usted en cada idioma',
     mapTitle: 'Mapa de ubicación Estambul, Turquía',
-    copyright: '© 2026 Oficina de Traducción Nida. Todos los derechos reservados.',
+    copyright: '© 2026 Servicios de Traducción Nida. Todos los derechos reservados.',
   },
 };
 

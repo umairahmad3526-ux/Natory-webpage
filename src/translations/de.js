@@ -1,61 +1,116 @@
 const de = {
   meta: {
-    pageTitle: 'Übersetzungsbüro Nida | Beeidigte & Notariell Beglaubigte Übersetzungen',
+    pageTitle: 'Nida Übersetzungsbüro | Beeidigte & Notarielle Übersetzungen',
   },
   brand: {
-    name: 'NIDA ÜBERSETZUNG',
-    tagline: 'BEEIDIGTES NOTAR-ÜBERSETZUNGSBÜRO',
+    name: 'NIDA',
+    tagline: 'NOTARIELL BEGLAUBIGTE ÜBERSETZUNGSDIENSTE',
+    eyebrow: 'NIDA ÜBERSETZUNGSDIENSTE',
   },
   topBar: {
-    workingHoursLabel: 'Öffnungszeiten',
+    workingHoursLabel: 'Mo – Fr',
     workingHoursValue: '09:00 - 17:00',
-    location: 'Istanbul, Türkei',
+    location: 'Istanbul / Türkei',
     phone: '+90 (5XX) XXX XX XX',
+    quoteCta: 'Angebot anfordern',
     languageAriaLabel: 'Sprache auswählen',
   },
   nav: {
     home: 'Startseite',
     services: 'Leistungen',
     corporate: 'Über uns',
-    documentSubmission: 'Dokumenteinreichung',
+    faq: 'Häufige Fragen',
     contact: 'Kontakt',
+    quoteCta: 'Angebot anfordern',
     menuOpenLabel: 'Navigationsmenü öffnen',
     menuCloseLabel: 'Navigationsmenü schließen',
   },
   hero: {
-    heading: 'Beeidigte Übersetzungsdienste auf internationalem Niveau',
+    headingPrefix: 'Eine zuverlässige Brücke',
+    headingItalic: 'zwischen',
+    headingSuffix: 'den Sprachen.',
     description:
-      'Das Übersetzungsbüro Nida bietet rechtsgültige, zuverlässige und streng vertrauliche Übersetzungslösungen für Ihre offiziellen Dokumente, Handelsverträge und akademischen Arbeiten.',
-    primaryCta: 'Übersetzungsanfrage stellen',
-    secondaryCta: 'Büro kontaktieren',
+      'Mit unseren notariell beglaubigten Übersetzungsdiensten sorgen wir für Sicherheit bei Ihren Dokumenten und Klarheit in Ihrer Kommunikation.',
+    primaryCta: 'Leistungen entdecken',
+    secondaryCta: 'Kontakt per WhatsApp',
+    ribbonQuote: 'In jeder Sprache,\nan Ihrer Seite',
   },
   services: {
     heading: 'Unsere Leistungen',
-    subtitle: 'Unsere umfassenden und professionellen Übersetzungslösungen',
+    subtitle: 'Umfassende beeidigte und notariell beglaubigte Übersetzungslösungen',
     items: [
+      {
+        id: 'notarized',
+        title: 'Notariell Beglaubigte Übersetzung',
+        description:
+          'Fachgerechte Übersetzung und komplette Abwicklung der notariellen Beglaubigung.',
+      },
       {
         id: 'sworn',
         title: 'Beeidigte Übersetzung',
         description:
-          'Ihre Dokumente zur Vorlage bei Behörden, Institutionen und Konsulaten werden von unseren beeidigten Übersetzern fachgerecht übersetzt.',
+          'Rechtsgültige Übersetzungen mit Stempel und Unterschrift unserer beeidigten Übersetzer.',
       },
       {
-        id: 'notarized',
-        title: 'Notariell beglaubigte Übersetzung',
+        id: 'academic',
+        title: 'Akademische Übersetzung',
         description:
-          'Zeugnisse, Vollmachten, Verträge und Ausweisdokumente werden ins Türkische oder andere Sprachen übersetzt und sorgfältig notariell beglaubigt.',
+          'Zeugnisse, Transkripte, Fachartikel und Anerkennungsunterlagen präzise übersetzt.',
       },
       {
-        id: 'commercialLegal',
-        title: 'Wirtschafts- und Rechtsübersetzung',
+        id: 'legalCommercial',
+        title: 'Rechts- & Wirtschaftsübersetzung',
         description:
-          'Gesellschaftsunterlagen, Handelsregisterauszüge, Gerichtsurteile und Verträge werden von unserem Team mit juristischer Fachexpertise übersetzt.',
+          'Verträge, Vollmachten, Handelsregister und Firmenunterlagen durch Rechtsexperten.',
       },
       {
-        id: 'interpretation',
-        title: 'Mündliches Dolmetschen',
+        id: 'official',
+        title: 'Amtliche Dokumentübersetzung',
         description:
-          'Wir beseitigen Sprachbarrieren durch Begleit- und Konsekutivdolmetschen bei Ihren Meetings, Konferenzen, Notar- und Grundbuchterminen.',
+          'Schnelle und fehlerfreie Übersetzung für Pässe, Ausweise, Personenstands- und Visaunterlagen.',
+      },
+      {
+        id: 'worldLanguages',
+        title: 'Übersetzung in Weltsprachen',
+        description:
+          'Professionelle Dienste in Türkisch, Deutsch, Englisch, Arabisch, Französisch, Russisch, Urdu und Spanisch.',
+      },
+    ],
+  },
+  whyChooseUs: {
+    aboutEyebrow: 'ÜBER UNS',
+    aboutHeading: 'Professionell, zuverlässig und lösungsorientiert.',
+    aboutDescription:
+      'Bei Nida stehen Qualität, Genauigkeit und Kundenzufriedenheit bei notariell beglaubigten Übersetzungen an erster Stelle. Wir unterstützen Sie in allen Sprachen für offizielle und persönliche Dokumente.',
+    aboutCta: 'Mehr erfahren',
+    whyHeading: 'Warum NIDA?',
+    pillars: [
+      { id: 'trusted', label: 'Zuverlässiger Service' },
+      { id: 'fast', label: 'Schnelle Lieferung' },
+      { id: 'support', label: 'Professionelle Beratung' },
+      { id: 'standards', label: 'Internationale Standards' },
+    ],
+  },
+  ctaBanner: {
+    heading: 'Kontaktieren Sie uns für Ihren Übersetzungsbedarf.',
+    subtitle:
+      'Senden Sie Ihr Dokument für ein schnelles Angebot oder wenden Sie sich direkt an unser Büro.',
+    button: 'Zur Kontaktseite',
+  },
+  faq: {
+    heading: 'Häufig gestellte Fragen',
+    items: [
+      {
+        q: 'Kann ich Dokumente ohne Bürobesuch einreichen?',
+        a: 'Ja. Senden Sie einfach ein klares Foto oder einen Scan per WhatsApp, um sofort Preis und Bearbeitungszeit zu erhalten.',
+      },
+      {
+        q: 'Wie lange dauert eine notariell beglaubigte Übersetzung?',
+        a: 'Standarddokumente mit einer Seite werden in der Regel noch am selben Werktag übersetzt und notariell beglaubigt.',
+      },
+      {
+        q: 'Welche Sprachen werden abgedeckt?',
+        a: 'Wir übersetzen beeidigt und beglaubigt in Türkisch, Deutsch, Englisch, Arabisch, Französisch, Russisch, Urdu, Spanisch und viele weitere Sprachen.',
       },
     ],
   },
@@ -88,23 +143,6 @@ const de = {
     whatsappMessage:
       'Guten Tag, ich möchte ein Dokument beim Übersetzungsbüro Nida einreichen und ein Angebot erhalten.',
   },
-  whyChooseUs: {
-    heading: 'Warum wir?',
-    paragraphs: [
-      'Mit langjähriger Erfahrung bietet das Übersetzungsbüro Nida erstklassige beeidigte Übersetzungsdienste für Firmen- und Privatkunden.',
-      'Unser Ziel ist es, Sprachbarrieren abzubauen und präziseste Übersetzungen unter Wahrung der Originaltreue und terminologischen Konsistenz zu liefern.',
-    ],
-    highlights: [
-      'Erfahrene beeidigte Übersetzer mit Fachkompetenz',
-      'Präzise Übersetzungen mit voller terminologischer Konsistenz',
-      'Streng vertrauliche Behandlung aller eingereichten Dokumente',
-      'Schneller und effizienter Service mit termingerechter Lieferung',
-      'Umfassende Expertise für Behörden-, Notar- und Apostille-Prozesse',
-    ],
-    statValue: '50+',
-    statLabel: 'Kundenbewertungen',
-    statSubtext: 'Zuverlässiges Büro in Istanbul',
-  },
   testimonials: {
     heading: 'Kundenbewertungen',
     subtitle: 'Erfahrungen unserer Kunden, die sich für uns entschieden haben',
@@ -131,14 +169,14 @@ const de = {
         quote:
           'Seit Jahren vertrauen wir unsere Unternehmensverträge und Handelsunterlagen diesem Büro an – stets pünktlich und präzise.',
         author: 'John D.',
-        service: 'Wirtschafts- & Rechtsübersetzung',
+        service: 'Rechts- & Wirtschaftsübersetzung',
       },
       {
         id: 4,
         quote:
-          'Dank der kompetenten Dolmetscherbegleitung beim Notar und Grundbuchamt verlief unser gesamter Termin ohne jede Verzögerung.',
+          'Dank der kompetenten Begleitung beim Notar und Grundbuchamt verlief unser gesamter Termin ohne jede Verzögerung.',
         author: 'Elif Y.',
-        service: 'Mündliches Dolmetschen',
+        service: 'Amtliche Dokumentübersetzung',
       },
       {
         id: 5,
@@ -157,24 +195,16 @@ const de = {
     ],
   },
   footer: {
-    companyHeading: 'NIDA ÜBERSETZUNG',
-    companyDescription:
-      'Ihr vertrauenswürdiger Lösungspartner für amtliche und beeidigte Übersetzungen.',
-    contactHeading: 'Kontaktinformationen',
-    phoneLabel: 'Telefon',
+    companyHeading: 'NIDA',
+    companyDescription: 'Notariell beglaubigte & beeidigte Übersetzungsdienste',
     phoneValue: '+90 (5XX) XXX XX XX',
-    whatsappLabel: 'WhatsApp',
-    whatsappValue: '+90 (5XX) XXX XX XX',
-    emailLabel: 'E-Mail',
     emailValue: 'info@nida-translation.example',
-    workingHoursLabel: 'Öffnungszeiten',
-    workingHoursValue: '09:00 - 17:00',
-    locationHeading: 'Standort',
-    city: 'Istanbul, Türkei',
+    city: 'Istanbul / Türkei',
     addressPlaceholder:
-      '[Platzhalter Büroadresse: Musterviertel, Musterstraße Nr. XX, Etage X, Istanbul, Türkei]',
+      '[Platzhalter Büroadresse: Musterviertel, Musterstraße Nr. XX, Istanbul, Türkei]',
+    signature: 'Nida. In jeder Sprache für Sie da',
     mapTitle: 'Standortkarte Istanbul, Türkei',
-    copyright: '© 2026 Übersetzungsbüro Nida. Alle Rechte vorbehalten.',
+    copyright: '© 2026 Nida Übersetzungsbüro. Alle Rechte vorbehalten.',
   },
 };
 

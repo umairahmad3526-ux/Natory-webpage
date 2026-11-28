@@ -3,59 +3,114 @@ const fr = {
     pageTitle: 'Bureau de Traduction Nida | Traduction Assermentée et Notariée',
   },
   brand: {
-    name: 'NIDA TRADUCTION',
-    tagline: 'BUREAU DE TRADUCTION ASSERMENTÉE ET NOTARIÉE',
+    name: 'NIDA',
+    tagline: 'SERVICES DE TRADUCTION NOTARIÉE',
+    eyebrow: 'BUREAU DE TRADUCTION NIDA',
   },
   topBar: {
-    workingHoursLabel: 'Heures d’ouverture',
+    workingHoursLabel: 'Lun – Ven',
     workingHoursValue: '09:00 - 17:00',
-    location: 'Istanbul, Turquie',
+    location: 'Istanbul / Turquie',
     phone: '+90 (5XX) XXX XX XX',
+    quoteCta: 'Demander un devis',
     languageAriaLabel: 'Choisir la langue',
   },
   nav: {
     home: 'Accueil',
     services: 'Nos Services',
     corporate: 'À Propos',
-    documentSubmission: 'Envoi de Documents',
+    faq: 'FAQ',
     contact: 'Contact',
+    quoteCta: 'Demander un devis',
     menuOpenLabel: 'Ouvrir le menu',
     menuCloseLabel: 'Fermer le menu',
   },
   hero: {
-    heading: 'Services de Traduction Assermentée aux Normes Internationales',
+    headingPrefix: 'Un pont',
+    headingItalic: 'fiable',
+    headingSuffix: 'entre les langues.',
     description:
-      'Le Bureau de Traduction Nida propose des solutions de traduction juridiquement valides, fiables et confidentielles pour vos documents officiels, contrats commerciaux et travaux académiques.',
-    primaryCta: 'Créer une Demande de Traduction',
-    secondaryCta: 'Contacter Notre Bureau',
+      'Avec nos services de traduction notariée, nous garantissons la sécurité de vos documents et la fluidité de votre communication.',
+    primaryCta: 'Découvrir nos services',
+    secondaryCta: 'Contact via WhatsApp',
+    ribbonQuote: 'Dans chaque langue,\nà chaque étape avec vous',
   },
   services: {
     heading: 'Nos Services',
-    subtitle: 'Nos solutions de traduction complètes et professionnelles',
+    subtitle: 'Solutions complètes de traduction assermentée et notariée dans toutes les langues',
     items: [
-      {
-        id: 'sworn',
-        title: 'Traduction Assermentée',
-        description:
-          'Vos documents destinés aux institutions officielles, organismes et consulats sont traduits avec précision par nos traducteurs assermentés.',
-      },
       {
         id: 'notarized',
         title: 'Traduction Notariée',
         description:
-          'Vos diplômes, procurations, contrats et pièces d’identité sont traduits en turc ou vers d’autres langues avec un suivi rigoureux de la légalisation notariale.',
+          'Traduction et prise en charge complète de la légalisation notariale pour vos démarches.',
       },
       {
-        id: 'commercialLegal',
-        title: 'Traduction Commerciale et Juridique',
+        id: 'sworn',
+        title: 'Traduction Assermentée',
         description:
-          'Statuts d’entreprise, extraits du registre du commerce, décisions judiciaires et contrats sont traduits par nos experts en terminologie juridique.',
+          'Traductions officiellement signées et cachetées par nos traducteurs assermentés.',
       },
       {
-        id: 'interpretation',
-        title: 'Interprétation Orale',
+        id: 'academic',
+        title: 'Traduction Académique',
         description:
-          'Nous supprimons les barrières linguistiques grâce à un accompagnement en interprétation consécutive et de liaison lors de vos réunions, conférences et actes notariés.',
+          'Diplômes, relevés de notes, thèses et dossiers d’équivalence traduits avec rigueur.',
+      },
+      {
+        id: 'legalCommercial',
+        title: 'Traduction Juridique & Commerciale',
+        description:
+          'Contrats, procurations, statuts et actes commerciaux traduits par des juristes linguistes.',
+      },
+      {
+        id: 'official',
+        title: 'Traduction de Documents Officiels',
+        description:
+          'Traduction rapide et exacte de passeports, pièces d’identité, actes d’état civil et visas.',
+      },
+      {
+        id: 'worldLanguages',
+        title: 'Traduction Multilingue Mondiale',
+        description:
+          'Services professionnels en turc, français, anglais, arabe, allemand, russe, ourdou et espagnol.',
+      },
+    ],
+  },
+  whyChooseUs: {
+    aboutEyebrow: 'À PROPOS',
+    aboutHeading: 'Professionnel, fiable et orienté solutions.',
+    aboutDescription:
+      'Chez Nida, nous plaçons la qualité, la précision et la satisfaction client au cœur de nos traductions notariées. Nous vous accompagnons dans toutes les langues pour vos documents officiels et personnels.',
+    aboutCta: 'En savoir plus',
+    whyHeading: 'Pourquoi NIDA ?',
+    pillars: [
+      { id: 'trusted', label: 'Service Fiable' },
+      { id: 'fast', label: 'Livraison Rapide' },
+      { id: 'support', label: 'Accompagnement Pro' },
+      { id: 'standards', label: 'Normes Internationales' },
+    ],
+  },
+  ctaBanner: {
+    heading: 'Contactez-nous pour vos besoins en traduction.',
+    subtitle:
+      'Envoyez votre document pour un devis rapide ou échangez directement avec notre bureau.',
+    button: 'Aller à la page Contact',
+  },
+  faq: {
+    heading: 'Questions Fréquentes',
+    items: [
+      {
+        q: 'Puis-je envoyer mes documents sans me déplacer ?',
+        a: 'Oui. Envoyez une photo nette ou un scan via WhatsApp pour recevoir immédiatement un devis et le délai estimé.',
+      },
+      {
+        q: 'Combien de temps prend la traduction notariée ?',
+        a: 'Les documents standards d’une page sont généralement traduits et certifiés chez le notaire le jour même.',
+      },
+      {
+        q: 'Quelles langues couvrez-vous ?',
+        a: 'Nous assurons des traductions assermentées et notariées en turc, français, anglais, arabe, allemand, russe, ourdou, espagnol et bien plus.',
       },
     ],
   },
@@ -88,23 +143,6 @@ const fr = {
     whatsappMessage:
       'Bonjour, je souhaite envoyer un document au Bureau de Traduction Nida pour obtenir un devis et les délais.',
   },
-  whyChooseUs: {
-    heading: 'Pourquoi Nous Choisir ?',
-    paragraphs: [
-      'Fort de nombreuses années d’expérience, le Bureau de Traduction Nida fournit des services de traduction assermentée de haute qualité aux entreprises et aux particuliers.',
-      'Notre objectif est d’éliminer les barrières linguistiques tout en garantissant la fidélité absolue au texte source et la rigueur terminologique.',
-    ],
-    highlights: [
-      'Traducteurs assermentés expérimentés et spécialisés',
-      'Traductions précises respectant l’intégrité terminologique',
-      'Traitement strictement confidentiel de tous vos documents',
-      'Service rapide et efficace axé sur le respect des délais',
-      'Expertise officielle pour notaires, consulats et apostille',
-    ],
-    statValue: '50+',
-    statLabel: 'Évaluations Clients',
-    statSubtext: 'Bureau de Confiance à Istanbul',
-  },
   testimonials: {
     heading: 'Avis des Clients',
     subtitle: 'Les retours de nos clients qui nous ont fait confiance',
@@ -131,14 +169,14 @@ const fr = {
         quote:
           'Nous leur confions depuis des années la traduction de nos contrats commerciaux et dossiers juridiques avec une entière satisfaction.',
         author: 'John D.',
-        service: 'Traduction Commerciale et Juridique',
+        service: 'Traduction Juridique & Commerciale',
       },
       {
         id: 4,
         quote:
-          'Grâce à leur interprète lors de nos démarches chez le notaire et au cadastre, toute la procédure s’est déroulée sans le moindre accroc.',
+          'Grâce à leur accompagnement lors de nos démarches chez le notaire et au cadastre, toute la procédure s’est déroulée sans le moindre accroc.',
         author: 'Elif Y.',
-        service: 'Interprétation Orale',
+        service: 'Traduction de Documents Officiels',
       },
       {
         id: 5,
@@ -157,22 +195,14 @@ const fr = {
     ],
   },
   footer: {
-    companyHeading: 'NIDA TRADUCTION',
-    companyDescription:
-      'Votre Partenaire de Confiance pour la Traduction Officielle et Assermentée.',
-    contactHeading: 'Coordonnées',
-    phoneLabel: 'Téléphone',
+    companyHeading: 'NIDA',
+    companyDescription: 'Services de Traduction Notariée et Assermentée',
     phoneValue: '+90 (5XX) XXX XX XX',
-    whatsappLabel: 'WhatsApp',
-    whatsappValue: '+90 (5XX) XXX XX XX',
-    emailLabel: 'E-mail',
     emailValue: 'info@nida-translation.example',
-    workingHoursLabel: 'Heures d’ouverture',
-    workingHoursValue: '09:00 - 17:00',
-    locationHeading: 'Localisation',
-    city: 'Istanbul, Turquie',
+    city: 'Istanbul / Turquie',
     addressPlaceholder:
-      '[Adresse indicative du bureau : Quartier Exemple, Rue Exemple N° XX, Étage X, Istanbul, Turquie]',
+      '[Adresse indicative : Quartier Exemple, Rue Exemple N° XX, Istanbul, Turquie]',
+    signature: 'Nida. Avec vous dans chaque langue',
     mapTitle: 'Carte de localisation Istanbul, Turquie',
     copyright: '© 2026 Bureau de Traduction Nida. Tous droits réservés.',
   },

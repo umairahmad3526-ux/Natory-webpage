@@ -1,68 +1,123 @@
 const en = {
   meta: {
-    pageTitle: 'Nida Translation Office | Sworn & Notarized Translation',
+    pageTitle: 'Nida Translation Services | Sworn & Notarized Translation',
   },
   brand: {
-    name: 'NIDA TRANSLATION',
-    tagline: 'NOTARY SWORN TRANSLATION OFFICE',
+    name: 'NIDA',
+    tagline: 'NOTARIZED TRANSLATION SERVICES',
+    eyebrow: 'NIDA TRANSLATION SERVICES',
   },
   topBar: {
-    workingHoursLabel: 'Working Hours',
+    workingHoursLabel: 'Mon – Fri',
     workingHoursValue: '09:00 - 17:00',
-    location: 'Istanbul, Turkey',
+    location: 'Istanbul / Turkey',
     phone: '+90 (5XX) XXX XX XX',
+    quoteCta: 'Get a Quote',
     languageAriaLabel: 'Select language',
   },
   nav: {
     home: 'Home',
     services: 'Our Services',
-    corporate: 'Corporate',
-    documentSubmission: 'Document Submission',
+    corporate: 'About Us',
+    faq: 'FAQ',
     contact: 'Contact',
+    quoteCta: 'Get a Quote',
     menuOpenLabel: 'Open navigation menu',
     menuCloseLabel: 'Close navigation menu',
   },
   hero: {
-    heading: 'Sworn Translation Services at International Standards',
+    headingPrefix: 'A reliable bridge',
+    headingItalic: 'across',
+    headingSuffix: 'languages.',
     description:
-      'Nida Translation Office offers legally valid, reliable, and confidentiality-based translation solutions for your official documents, commercial agreements, and academic studies.',
-    primaryCta: 'Create a Translation Request',
-    secondaryCta: 'Contact Our Office',
+      'With our notarized translation services, we deliver trusted accuracy for your documents and seamless clarity in your communication.',
+    primaryCta: 'Explore Our Services',
+    secondaryCta: 'Contact via WhatsApp',
+    ribbonQuote: 'By your side,\nin every language',
   },
   services: {
     heading: 'Our Services',
-    subtitle: 'Our comprehensive and professional translation solutions',
+    subtitle: 'Comprehensive sworn and notarized translation solutions in all languages',
     items: [
-      {
-        id: 'sworn',
-        title: 'Sworn Translation',
-        description:
-          'Your documents to be submitted to official institutions, organizations, and consulates are properly translated by our sworn translators.',
-      },
       {
         id: 'notarized',
         title: 'Notarized Translation',
         description:
-          'Documents such as diplomas, powers of attorney, contracts, and identification cards are translated into Turkish or other languages, and the notary certification process is carried out meticulously.',
+          'Translation and full notary certification handling for official institutional submissions.',
       },
       {
-        id: 'commercialLegal',
-        title: 'Commercial and Legal Translation',
+        id: 'sworn',
+        title: 'Sworn Translation',
         description:
-          'Company forms, commercial registration documents, court decisions, and your contracts are translated by our team of translators who are experts in legal terminology.',
+          'Legally valid translations signed and stamped by our certified sworn translators.',
       },
       {
-        id: 'interpretation',
-        title: 'Oral Interpretation',
+        id: 'academic',
+        title: 'Academic Translation',
         description:
-          'We eliminate communication barriers with liaison and consecutive translation support during your meetings, conferences, notary, and title deed proceedings.',
+          'Diplomas, transcripts, research papers, and equivalency records translated with scholarly precision.',
+      },
+      {
+        id: 'legalCommercial',
+        title: 'Legal & Commercial Translation',
+        description:
+          'Contracts, powers of attorney, company filings, and corporate documents handled by legal specialists.',
+      },
+      {
+        id: 'official',
+        title: 'Official Document Translation',
+        description:
+          'Fast, accurate translation for passports, IDs, civil registry extracts, and visa files.',
+      },
+      {
+        id: 'worldLanguages',
+        title: 'World Languages Translation',
+        description:
+          'Professional support in Turkish, English, Arabic, German, French, Russian, Urdu, Spanish, and more.',
+      },
+    ],
+  },
+  whyChooseUs: {
+    aboutEyebrow: 'ABOUT US',
+    aboutHeading: 'Professional, reliable, and solution-oriented.',
+    aboutDescription:
+      'At Nida, we prioritize quality, accuracy, and client satisfaction in every notarized translation. We stand by you for all official and personal documents across every language.',
+    aboutCta: 'Learn More',
+    whyHeading: 'Why NIDA?',
+    pillars: [
+      { id: 'trusted', label: 'Reliable Service' },
+      { id: 'fast', label: 'Fast Delivery' },
+      { id: 'support', label: 'Professional Support' },
+      { id: 'standards', label: 'International Standards' },
+    ],
+  },
+  ctaBanner: {
+    heading: 'Reach out to us for your translation needs.',
+    subtitle:
+      'Fill out the submission steps for a fast quote or get in touch with our office.',
+    button: 'Go to Contact Page',
+  },
+  faq: {
+    heading: 'Frequently Asked Questions',
+    items: [
+      {
+        q: 'Can I send documents without visiting the office?',
+        a: 'Yes. Simply send a clear scan or photo of your document via WhatsApp to receive an instant quote and turnaround estimate.',
+      },
+      {
+        q: 'How long does notarized translation take?',
+        a: 'Standard single-page documents are usually translated by our sworn translators and notarized within the same business day.',
+      },
+      {
+        q: 'Which languages do you support?',
+        a: 'We offer sworn and notarized translations in Turkish, English, Arabic, German, French, Russian, Urdu, Spanish, and dozens of other languages.',
       },
     ],
   },
   documentSubmission: {
     heading: 'Document Submission Procedure',
     intro:
-      'You can quickly start the translation process of your documents without coming to our office. To send the document, simply follow the steps below.',
+      'You can quickly start the translation process of your documents without coming to our office. Simply follow the steps below.',
     steps: [
       {
         number: '1',
@@ -86,23 +141,6 @@ const en = {
     whatsappSublabel: 'Our WhatsApp Line',
     whatsappMessage:
       'Hello, I would like to submit a document to Nida Translation Office and receive a quote.',
-  },
-  whyChooseUs: {
-    heading: 'Why Choose Us?',
-    paragraphs: [
-      'At Nida Translation Office, with years of experience, we provide high-quality sworn translation services to our corporate and individual clients.',
-      'Our goal is to eliminate language barriers and provide the most accurate translation services while maintaining fidelity to the original text and terminological integrity.',
-    ],
-    highlights: [
-      'Experienced sworn translators specialized across disciplines',
-      'Accurate translations preserving full terminological integrity',
-      'Confidential document handling with strict data privacy',
-      'Fast and efficient service committed to on-time delivery',
-      'Official translation expertise for notary, apostille, and consulates',
-    ],
-    statValue: '50+',
-    statLabel: 'Customer Evaluations',
-    statSubtext: 'Trusted Office in Istanbul',
   },
   testimonials: {
     heading: 'Customer Reviews',
@@ -130,14 +168,14 @@ const en = {
         quote:
           'They have delivered the translations of our corporate agreements and commercial filings on time and accurately for years.',
         author: 'John D.',
-        service: 'Commercial & Legal Translation',
+        service: 'Legal & Commercial Translation',
       },
       {
         id: 4,
         quote:
-          'Thanks to their oral interpretation support during our notary and property title deed procedures, everything went smoothly without any delays.',
+          'Thanks to their support during our notary and property title deed procedures, everything went smoothly without any delays.',
         author: 'Elif Y.',
-        service: 'Oral Interpretation',
+        service: 'Official Document Translation',
       },
       {
         id: 5,
@@ -156,24 +194,16 @@ const en = {
     ],
   },
   footer: {
-    companyHeading: 'NIDA TRANSLATION',
-    companyDescription:
-      'Your Trusted Solution Partner in Official and Sworn Translation.',
-    contactHeading: 'Contact Information',
-    phoneLabel: 'Phone',
+    companyHeading: 'NIDA',
+    companyDescription: 'Notarized & Sworn Translation Services',
     phoneValue: '+90 (5XX) XXX XX XX',
-    whatsappLabel: 'WhatsApp',
-    whatsappValue: '+90 (5XX) XXX XX XX',
-    emailLabel: 'Email',
     emailValue: 'info@nida-translation.example',
-    workingHoursLabel: 'Working Hours',
-    workingHoursValue: '09:00 - 17:00',
-    locationHeading: 'Location',
-    city: 'Istanbul, Turkey',
+    city: 'Istanbul / Turkey',
     addressPlaceholder:
-      '[Office Address Placeholder: Sample District, Sample Street No: XX, Floor: X, Istanbul, Turkey]',
+      '[Office Address Placeholder: Sample District, Sample Street No: XX, Istanbul, Turkey]',
+    signature: 'Nida. With you in every language',
     mapTitle: 'Istanbul, Turkey Location Map',
-    copyright: '© 2026 Nida Translation Office. All rights reserved.',
+    copyright: '© 2026 Nida Translation Services. All rights reserved.',
   },
 };
 

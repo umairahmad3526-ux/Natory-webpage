@@ -1,37 +1,66 @@
-import { Clock, MapPin, Phone } from 'lucide-react';
-import { useLanguage } from '../context/LanguageContext';
-import LanguageSelector from './LanguageSelector';
+import { ArrowRight, Clock, MapPin } from 'lucide-react';
+import { NOVATER_DATA } from '../data/novaterContent';
+import { InstagramIcon, LinkedInIcon, WhatsAppIcon } from './BrandGraphics';
 
-export default function TopBar() {
-  const { t } = useLanguage();
-
+export default function TopBar({ onOpenModal }) {
   return (
     <div className="top-bar">
       <div className="container top-bar-inner">
         <div className="top-bar-left">
-          <span className="top-bar-item top-bar-hours">
-            <Clock size={14} className="top-bar-icon" aria-hidden="true" />
-            <span>
-              {t.topBar.workingHoursLabel}: {t.topBar.workingHoursValue}
-            </span>
+          <span className="top-bar-item">
+            <MapPin size={12} className="top-bar-icon" aria-hidden="true" />
+            <span>{NOVATER_DATA.topBar.location}</span>
           </span>
-          <span className="top-bar-item top-bar-location">
-            <MapPin size={14} className="top-bar-icon" aria-hidden="true" />
-            <span>{t.topBar.location}</span>
+          <span className="top-bar-divider" aria-hidden="true" />
+          <span className="top-bar-item top-bar-hours">
+            <Clock size={12} className="top-bar-icon" aria-hidden="true" />
+            <span>{NOVATER_DATA.topBar.workingHours}</span>
           </span>
         </div>
 
         <div className="top-bar-right">
-          <a
-            href="tel:+905000000000"
-            className="top-bar-item top-bar-phone"
-            dir="ltr"
+          <div className="top-bar-socials" aria-label="Sosyal medya">
+            <a
+              href="#contact"
+              className="top-bar-social-circle"
+              aria-label="Instagram"
+              onClick={(e) => {
+                e.preventDefault();
+                onOpenModal('quote');
+              }}
+            >
+              <InstagramIcon size={11} />
+            </a>
+            <a
+              href="#contact"
+              className="top-bar-social-circle"
+              aria-label="LinkedIn"
+              onClick={(e) => {
+                e.preventDefault();
+                onOpenModal('quote');
+              }}
+            >
+              <LinkedInIcon size={11} />
+            </a>
+            <a
+              href={NOVATER_DATA.footer.whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="top-bar-social-circle"
+              aria-label="WhatsApp"
+            >
+              <WhatsAppIcon size={11} />
+            </a>
+          </div>
+
+          <button
+            type="button"
+            className="top-bar-quote-btn"
+            onClick={() => onOpenModal('quote')}
           >
-            <Phone size={14} className="top-bar-icon" aria-hidden="true" />
-            <span>{t.topBar.phone}</span>
-          </a>
-          <span className="top-bar-divider" aria-hidden="true" />
-          <LanguageSelector />
+            <span>{NOVATER_DATA.topBar.quoteCta}</span>
+            <ArrowRight size={12} aria-hidden="true" />
+          </button>
         </div>
       </div>
     </div>

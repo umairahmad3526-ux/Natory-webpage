@@ -1,80 +1,125 @@
+/* D. "Hizmetlerimiz" Overlapping Container */
 .services-section {
+  position: relative;
+  z-index: 4;
+  margin-top: -36px;
+  padding-bottom: 14px;
+}
+
+.services-panel {
   background-color: var(--color-white);
-  padding-block: 84px;
+  border-radius: 18px;
+  padding: 14px 18px 16px;
+  box-shadow: 0 -6px 24px rgba(67, 43, 71, 0.07), 0 8px 22px rgba(67, 43, 71, 0.05);
+  border: 1px solid var(--color-page-border);
+}
+
+.services-heading-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.services-heading-line {
+  flex: 1;
+  max-width: 280px;
+  min-width: 24px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-divider));
+}
+
+.services-heading-line.is-end {
+  background: linear-gradient(90deg, var(--color-divider), transparent);
+}
+
+.services-heading {
+  font-family: var(--font-serif);
+  font-size: clamp(1.2rem, 1.8vw, 1.48rem);
+  font-weight: 600;
+  color: var(--color-plum);
+  margin: 0;
+  white-space: nowrap;
 }
 
 .services-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
 }
 
 .service-card {
-  background-color: var(--color-white);
-  border: 1px solid var(--color-burgundy-border);
-  border-radius: var(--radius-sm);
-  padding: 36px 30px;
+  background-color: var(--color-lavender);
+  border: 1px solid var(--color-lavender-border);
+  border-radius: 12px;
+  padding: 14px 10px 13px;
   text-align: center;
-  box-shadow: var(--shadow-sm);
-  transition: transform var(--transition-fast), box-shadow var(--transition-fast),
-    border-color var(--transition-fast);
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast),
+    background-color var(--transition-fast), border-color var(--transition-fast);
 }
 
 .service-card:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-card-hover);
-  border-color: var(--color-burgundy);
+  transform: translateY(-3px);
+  background-color: var(--color-white);
+  border-color: var(--color-plum);
+  box-shadow: var(--shadow-hover);
 }
 
 .service-icon-wrap {
-  width: 56px;
-  height: 56px;
-  border-radius: 50%;
-  background-color: rgba(110, 20, 30, 0.06);
-  border: 1px solid rgba(201, 162, 77, 0.4);
-  color: var(--color-burgundy);
+  color: var(--color-plum);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 18px;
-  transition: background-color var(--transition-fast), color var(--transition-fast);
-}
-
-.service-card:hover .service-icon-wrap {
-  background-color: var(--color-burgundy);
-  color: var(--color-white);
 }
 
 .service-title {
-  font-family: var(--font-serif);
-  font-size: 1.24rem;
-  font-weight: 700;
-  color: var(--color-text);
-  margin-bottom: 12px;
-}
-
-.service-description {
-  font-size: 0.93rem;
-  color: var(--color-text-muted);
-  line-height: 1.7;
+  font-family: var(--font-sans);
+  font-size: 0.81rem;
+  font-weight: 600;
+  color: var(--color-plum);
+  line-height: 1.28;
   margin-bottom: 0;
-  max-width: 440px;
+  white-space: pre-line;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1024px) {
+  .services-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
   .services-section {
-    padding-block: 64px;
+    margin-top: -26px;
+  }
+
+  .services-panel {
+    padding: 16px 14px;
+    border-radius: 16px;
   }
 
   .services-grid {
-    grid-template-columns: 1fr;
-    gap: 18px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
   }
 
   .service-card {
-    padding: 28px 22px;
+    padding: 15px 8px 14px;
+  }
+
+  .service-title {
+    font-size: 0.78rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .services-grid {
+    grid-template-columns: 1fr;
   }
 }
