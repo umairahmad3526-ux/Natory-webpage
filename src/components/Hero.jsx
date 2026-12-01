@@ -59,9 +59,17 @@ export default function Hero() {
             </a>
           </div>
         </div>
+
+        {/* Dedicated clear visual frame on tablet/mobile so globe, books & vase are sharp and uncropped */}
+        <div className="hero-mobile-visual" aria-hidden="true">
+          <img src={heroBg} alt="" className="hero-mobile-img" />
+          <div className="hero-mobile-ribbon">
+            <span>{t.hero.diagonalQuote}</span>
+          </div>
+        </div>
       </div>
 
-      {/* Sweeping translucent plum ribbon matching reference */}
+      {/* Sweeping translucent plum ribbon matching reference on desktop */}
       <div className="hero-ribbon-wrap" aria-hidden="true">
         <svg
           className="hero-ribbon-svg"

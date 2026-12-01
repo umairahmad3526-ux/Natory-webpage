@@ -12,7 +12,6 @@ import { useLanguage } from '../context/useLanguage';
 import {
   BosphorusSilhouette,
   GalataSilhouette,
-  NovaterLogo,
 } from './BrandGraphics';
 import '../styles/WhyChooseUs.css';
 
@@ -30,17 +29,13 @@ export default function WhyChooseUs({ onOpenModal }) {
     <section id="corporate" className="why-section">
       <div className="container">
         <div className="bento-three-col">
-          {/* Column 1: Office Reception Photo with White N Logo & NOVATER */}
+          {/* Column 1: Office Reception Photo Card */}
           <div className="about-photo-card">
             <img
               src={officeImg}
               alt={t.brand.name}
               className="about-photo-img"
             />
-            <div className="about-photo-brand" aria-hidden="true">
-              <NovaterLogo light className="about-photo-logo" />
-              <span className="about-photo-name">{t.brand.name}</span>
-            </div>
           </div>
 
           {/* Column 2: HAKKIMIZDA */}

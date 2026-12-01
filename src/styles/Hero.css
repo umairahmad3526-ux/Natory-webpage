@@ -189,6 +189,10 @@
   transform: rotate(5deg);
 }
 
+.hero-mobile-visual {
+  display: none;
+}
+
 @media (max-width: 1120px) {
   .hero {
     background-position: 75% bottom;
@@ -207,38 +211,75 @@
 
 @media (max-width: 960px) {
   .hero {
-    min-height: 340px;
-    padding-block: 36px 64px;
-    background-position: 82% bottom;
+    min-height: auto;
+    padding-block: 28px 48px;
+    background-image: none !important;
+    background: linear-gradient(180deg, #FFFFFF 0%, #F4EFF5 100%);
   }
 
-  .hero-overlay {
-    background: linear-gradient(
-      90deg,
-      rgba(255, 255, 255, 0.96) 0%,
-      rgba(244, 239, 245, 0.92) 60%,
-      rgba(244, 239, 245, 0.62) 100%
-    );
-  }
-
+  .hero-overlay,
   .hero-ribbon-wrap {
     display: none;
   }
-}
 
-@media (max-width: 640px) {
-  .hero {
-    min-height: auto;
-    padding-block: 32px 54px;
-    background-position: 84% bottom;
+  .hero-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: center;
   }
 
-  .hero-overlay {
-    background: linear-gradient(
-      180deg,
-      rgba(255, 255, 255, 0.94) 0%,
-      rgba(244, 239, 245, 0.88) 100%
-    );
+  .hero-mobile-visual {
+    display: block;
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--color-page-border);
+    box-shadow: var(--shadow-md);
+    background-color: #F4EFF5;
+    aspect-ratio: 16 / 10;
+    direction: ltr;
+  }
+
+  .hero-mobile-img {
+    width: 152%;
+    max-width: none;
+    height: auto;
+    display: block;
+    margin-left: -46%;
+    margin-top: -11%;
+  }
+
+  .hero-mobile-ribbon {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(84, 52, 105, 0.88) 0%, rgba(67, 43, 71, 0.96) 100%);
+    color: #FFFFFF;
+    padding: 7px 14px 7px 20px;
+    border-top-left-radius: 24px;
+    font-family: var(--font-script);
+    font-size: 0.9rem;
+    line-height: 1.15;
+    white-space: pre-line;
+    text-align: center;
+    box-shadow: -2px -2px 12px rgba(31, 16, 42, 0.2);
+  }
+
+  [dir='rtl'] .hero-mobile-ribbon {
+    font-family: var(--font-rtl);
+    font-size: 0.78rem;
+  }
+}
+
+@media (max-width: 720px) {
+  .hero {
+    padding-block: 24px 44px;
+  }
+
+  .hero-inner {
+    grid-template-columns: 1fr;
+    gap: 18px;
   }
 
   .hero-eyebrow {
@@ -253,6 +294,16 @@
 
   .hero-btn {
     width: 100%;
-    max-width: 300px;
+    max-width: 320px;
+  }
+
+  .hero-mobile-visual {
+    aspect-ratio: 16 / 10;
+  }
+
+  .hero-mobile-img {
+    width: 150%;
+    margin-left: -45%;
+    margin-top: -10%;
   }
 }
